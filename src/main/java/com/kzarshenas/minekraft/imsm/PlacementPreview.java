@@ -26,7 +26,6 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.Util;
 import net.minecraft.world.level.chunk.LevelChunk;
-import net.minecraft.core.SectionPos;
 import net.neoforged.neoforge.event.level.ChunkEvent;
 import net.minecraft.world.level.block.state.pattern.BlockInWorld;
 import net.minecraft.world.level.levelgen.structure.BoundingBox;
@@ -41,7 +40,6 @@ import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
 public final class PlacementPreview {
     private static final Map<String, SchematicSize> SIZES = new HashMap<>();
     private static Preview visible;
-    private static final int PENDING_DISTANCE = 64;
     private static final MultiBufferSource.BufferSource BUFFERS =
         MultiBufferSource.immediate(new ByteBufferBuilder(16384));
 
@@ -151,39 +149,31 @@ public final class PlacementPreview {
             PendingGenerators.received(chunk);
     }
 
+    // Only the pending generator under the crosshair shows its footprint (owner request 2026-11-28).
     private static void pending(Minecraft mc, RenderLevelStageEvent event) {
-        if (PendingGenerators.isEmpty()) return;
-        var camera = event.getCamera().getPosition();
-        int centerX = SectionPos.posToSectionCoord(camera.x), centerZ = SectionPos.posToSectionCoord(camera.z);
-        int radius = PENDING_DISTANCE / 16;
-        for (int x = centerX - radius; x <= centerX + radius; x++) for (int z = centerZ - radius; z <= centerZ + radius; z++) {
-            var chunk = mc.level.getChunkSource().getChunkNow(x, z);
-            var positions = chunk == null ? null : PendingGenerators.positions(chunk);
-            if (positions == null) continue;
-            for (var it = positions.entrySet().iterator(); it.hasNext();) {
-                var entry = it.next();
-                var pos = entry.getKey();
-                if (!(chunk.getBlockState(pos).getBlock() instanceof GeneratorBlock block) || !block.generator.stagesBuild()) {
-                    it.remove();
-                    continue;
-                }
-                if (pos.distToCenterSqr(camera) > PENDING_DISTANCE * PENDING_DISTANCE) continue;
-                var preview = staged(mc.level, block.generator, pos, entry.getValue());
-                if (preview == null) continue;
-                if (!event.getFrustum().isVisible(AABB.of(preview.box()).minmax(new AABB(pos).inflate(1)))) continue;
-                var pose = event.getPoseStack();
-                preview.draw(pose, BUFFERS.getBuffer(RenderType.lines()), camera);
-                pose.pushPose();
-                pose.translate(pos.getX() + 0.5 - camera.x, pos.getY() + 1.35 - camera.y, pos.getZ() + 0.5 - camera.z);
-                pose.mulPose(event.getCamera().rotation());
-                pose.scale(0.025F, -0.025F, 0.025F);
-                mc.font.drawInBatch(preview.label(), -mc.font.width(preview.label()) / 2F, 0,
-                    preview.allowed() ? 0xff82ff83 : 0xffff8983, true, pose.last().pose(), BUFFERS,
-                    Font.DisplayMode.NORMAL, 0, LightTexture.FULL_BRIGHT);
-                pose.popPose();
-            }
-            if (positions.isEmpty()) PendingGenerators.forget(chunk);
+        if (mc.screen != null || !(mc.hitResult instanceof BlockHitResult hit) || hit.getType() != HitResult.Type.BLOCK
+                || !targetsPending(mc, hit)) return;
+        var pos = hit.getBlockPos().immutable();
+        var block = (GeneratorBlock) mc.level.getBlockState(pos).getBlock();
+        var chunk = mc.level.getChunkAt(pos);
+        var positions = PendingGenerators.positions(chunk);
+        if (positions == null || !positions.containsKey(pos)) {
+            PendingGenerators.add(chunk, pos);
+            positions = PendingGenerators.positions(chunk);
         }
+        var camera = event.getCamera().getPosition();
+        var preview = staged(mc.level, block.generator, pos, positions.get(pos));
+        if (preview == null) return;
+        var pose = event.getPoseStack();
+        preview.draw(pose, BUFFERS.getBuffer(RenderType.lines()), camera);
+        pose.pushPose();
+        pose.translate(pos.getX() + 0.5 - camera.x, pos.getY() + 1.35 - camera.y, pos.getZ() + 0.5 - camera.z);
+        pose.mulPose(event.getCamera().rotation());
+        pose.scale(0.025F, -0.025F, 0.025F);
+        mc.font.drawInBatch(preview.label(), -mc.font.width(preview.label()) / 2F, 0,
+            preview.allowed() ? 0xff82ff83 : 0xffff8983, true, pose.last().pose(), BUFFERS,
+            Font.DisplayMode.NORMAL, 0, LightTexture.FULL_BRIGHT);
+        pose.popPose();
     }
 
     @SubscribeEvent
