@@ -3,6 +3,7 @@ package com.kzarshenas.minekraft.imsm;
 import java.io.IOException;
 import com.mojang.blaze3d.platform.NativeImage;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Screenshot;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -29,7 +30,7 @@ public final class PreviewFrameCheck {
     private static int step, ticks, requested = -1, receivedAt = -1;
     private static NativeImage before, beforeHud;
     enum Case {
-        HOUSE, OFFHAND, SIDE, GRASS, BLOCKED, CLIPPED, DISABLED, MISS, EMPTY, PENDING_LOADED, PENDING_TOGGLED, PENDING_REMOVED, PENDING_ADDED;
+        HOUSE, OFFHAND, SIDE, GRASS, BLOCKED, CLIPPED, DISABLED, MISS, EMPTY, PENDING_LOADED, PENDING_TOGGLED, PENDING_REMOVED, PENDING_ADDED, PENDING_CHECKERBOARD;
         boolean pending() { return ordinal() >= PENDING_LOADED.ordinal(); }
         boolean red() { return this == BLOCKED || this == CLIPPED; }
         boolean hidden() { return this == DISABLED || this == MISS || this == EMPTY || this == PENDING_TOGGLED || this == PENDING_REMOVED; }
@@ -51,6 +52,10 @@ public final class PreviewFrameCheck {
             mc.player.setYRot(180);
             mc.player.setXRot(29);
         }
+        if (step == CASES.length) {
+            checkPresses(mc);
+            return;
+        }
         if (prepared || mc.player == null || mc.level == null || mc.getSingleplayerServer() == null) return;
         prepared = true;
         CreativeTabOrderCheck.check();
@@ -60,6 +65,10 @@ public final class PreviewFrameCheck {
             var player = server.getPlayerList().getPlayer(id);
             player.setGameMode(GameType.CREATIVE);
             var level = player.serverLevel();
+            // A previous run intentionally built this house at the end of the input check.
+            var house = Template.get("blockhouse").dimensions.bounds(SUPPORT.above());
+            for (var p : BlockPos.betweenClosed(house.minX(),house.minY(),house.minZ(),house.maxX(),house.maxY(),house.maxZ()))
+                level.setBlockAndUpdate(p, Blocks.AIR.defaultBlockState());
             for (var p : BlockPos.betweenClosed(SUPPORT.offset(-2, 0, -2), SUPPORT.offset(2, 6, 4)))
                 level.setBlockAndUpdate(p, Blocks.AIR.defaultBlockState());
             level.setBlockAndUpdate(SUPPORT, Blocks.STONE.defaultBlockState());
@@ -86,7 +95,8 @@ public final class PreviewFrameCheck {
         mc.player.setItemInHand(InteractionHand.OFF_HAND, ItemStack.EMPTY);
         if (!test.pending() && test != Case.EMPTY) mc.player.setItemInHand(hand, new ItemStack(item));
         if (test.pending() && test != Case.PENDING_TOGGLED) {
-            var pendingState = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath(Imsm.ID, "blockhouse")).defaultBlockState();
+            String name = test == Case.PENDING_CHECKERBOARD ? "blockcheckerboard" : "blockhouse";
+            var pendingState = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath(Imsm.ID, name)).defaultBlockState();
             if (requested != step) {
                 requested = step;
                 receivedAt = -1;
@@ -102,10 +112,20 @@ public final class PreviewFrameCheck {
                         viewer.connection.send(new ClientboundLevelChunkWithLightPacket(chunk, level.getLightEngine(), null, null));
                     } else {
                         level.setBlockAndUpdate(PENDING, test == Case.PENDING_REMOVED ? Blocks.AIR.defaultBlockState() : pendingState);
+                        if (test == Case.PENDING_CHECKERBOARD) {
+                            Generation.owner(viewer).rows.put(name,1);
+                            pendingState.getBlock().setPlacedBy(level,PENDING,pendingState,viewer,new ItemStack(pendingState.getBlock()));
+                        }
                     }
                 });
             }
             if (mc.level.getBlockState(PENDING).isAir() != (test == Case.PENDING_REMOVED)) return;
+            if (test == Case.PENDING_CHECKERBOARD) {
+                if (!mc.level.getBlockState(PENDING).is(pendingState.getBlock()) || LandscapeBlock.plan(mc.level,PENDING,name).rows()!=1) return;
+                var preview = PlacementPreview.staged(mc.level,Imsm.CATALOG.get(name),PENDING,new PendingGenerators.Entry());
+                if (preview.box().getXSpan()!=32 || preview.box().getYSpan()!=1 || preview.box().getZSpan()!=32)
+                    throw new AssertionError("Synced checkerboard " + preview);
+            }
             if (receivedAt < 0) receivedAt = ticks;
             if (ticks - receivedAt < 15) return;
         }
@@ -128,6 +148,57 @@ public final class PreviewFrameCheck {
             if (!expected.equals(actual)) throw new AssertionError(test + " expected " + expected + " got " + actual);
         }
         before = Screenshot.takeScreenshot(mc.getMainRenderTarget());
+    }
+
+    private static int pressStage, firstPress;
+    private static void checkPresses(Minecraft mc) {
+        var player = mc.player;
+        var server = mc.getSingleplayerServer();
+        var key = mc.options.keyUse.getKey();
+        var house = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath(Imsm.ID,"blockhouse"));
+        var placed = SUPPORT.above();
+        var corner = placed.offset(-5,0,-7);
+        switch (pressStage) {
+            case 0 -> {
+                var id = player.getUUID();
+                server.execute(() -> {
+                    var viewer = server.getPlayerList().getPlayer(id);
+                    viewer.serverLevel().setBlockAndUpdate(placed,Blocks.AIR.defaultBlockState());
+                    viewer.serverLevel().setBlockAndUpdate(corner,Blocks.AIR.defaultBlockState());
+                    viewer.setItemInHand(InteractionHand.MAIN_HAND,new ItemStack(house));
+                    viewer.inventoryMenu.sendAllDataToRemote();
+                });
+                pressStage++;
+            }
+            case 1 -> {
+                if (!player.getMainHandItem().is(house.asItem()) || !(mc.hitResult instanceof BlockHitResult hit)
+                    || !hit.getBlockPos().equals(SUPPORT) || !mc.level.isEmptyBlock(corner)) return;
+                KeyMapping.set(key,true);
+                KeyMapping.click(key);
+                firstPress=ticks;
+                pressStage++;
+            }
+            case 2 -> {
+                if (ticks-firstPress < 24) return;
+                if (!mc.level.getBlockState(placed).is(house) || !mc.level.isEmptyBlock(corner)
+                    || !(mc.hitResult instanceof BlockHitResult hit) || !hit.getBlockPos().equals(placed))
+                    throw new AssertionError("Holding use must leave the targeted house generator pending");
+                KeyMapping.set(key,false);
+                pressStage++;
+            }
+            case 3 -> {
+                KeyMapping.set(key,true);
+                KeyMapping.click(key);
+                pressStage++;
+            }
+            case 4 -> {
+                KeyMapping.set(key,false);
+                if (!mc.level.getBlockState(corner).is(Blocks.COBBLESTONE) || mc.level.getBlockState(placed).is(house)) return;
+                pressStage++;
+                System.out.println("IMSM_DISTINCT_CLICKS_OK held 24 ticks, released, clicked again, house built");
+                mc.stop();
+            }
+        }
     }
 
     private static int changed(NativeImage source, NativeImage after, boolean red) {
@@ -202,7 +273,6 @@ public final class PreviewFrameCheck {
         beforeHud = null;
         if (++step == CASES.length) {
             System.out.println("IMSM_PREVIEW_FRAMEBUFFER_OK");
-            mc.stop();
         }
     }
 }

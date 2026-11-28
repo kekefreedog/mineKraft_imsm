@@ -1,6 +1,6 @@
 # IMSM port status
 
-Verified on November 28, 2026 with Temurin 21.0.13.1+2, Minecraft 1.21.1 and NeoForge 21.1.268. The [release JAR](dist/minekraft_imsm-1.0.0.jar) is 3,777,034 bytes. Its SHA-256 is `221d184e8b151996a39a2c240f2323b457d54c6e6bea51a6b31f35a131ce0bb3`.
+Verified on November 28, 2026 with Temurin 21.0.13.1+2, Minecraft 1.21.1 and NeoForge 21.1.268. The [release JAR](dist/minekraft_imsm-1.0.0.jar) is 3,791,032 bytes. Its SHA-256 is `54f3df4b437aefbff80deb9b5b6bec606f60671c537d747ef18b55be6cd81f94`.
 
 ## Port inventory
 
@@ -43,7 +43,7 @@ A production NeoForge installation loaded the JAR from an isolated `mods/` direc
 
 Undo cleared both highway samples and preserved the house. A second highway build was stopped with a saved placement cursor of **16,384 of 19,456**. On restart the job completed, both samples were present, and undo cleared them again.
 
-A mapped house-generator block also survived restart and stayed idle. Its expected first build cell remained air.
+A mapped house-generator block also survived restart and stayed idle. Its expected first build cell remained air. A pending cloud block also retained its saved row count, stride and seed after restart.
 
 A separate dedicated-server fixture used two simulated players, actual block-item placement, server commands, chat and server ticks. It decoded every template, checked all creative-tab entries and recipes, and exercised both placement modes. With the default settings, ordinary schematic, live and landscape placement left a pending block. A second player confirmed the house with redstone and received the undo target. Empty-hand confirmation built the tree. Sneak-use cancelled a landscape and dropped its generator in survival. Breaking a pending schematic cancelled it. With `instantBuild` enabled, the suite verified automatic generation, legacy glass cleanup and the book setting. It also checked player and dimension isolation, the last-build remover and the legacy vertical limits. Two jobs shared **4,096** processed cells in one tick. A live boat paused outside the owner's range, drew a frame when the owner returned, accepted the owner's travel distance, and stopped on the owner's command. A second player's remove-live command left it running. Manual maze setup produced the selected wall material.
 
@@ -51,22 +51,23 @@ The headless client-data run used Minecraft's blockstate model loader for every 
 
 ## Placement preview verification
 
-The client reads the three schematic dimensions and shares the generation code's anchor, corner and frame placement calculations. The preview audit compared all 827 ordinary generators, 16 live generators and four volume removers against their expected extents. For live generators it checked every frame at the initial position and included the stationary base when present. All 847 matched. The two history-dependent removers and three procedural landscape generators showed their labelled activation points. The audit also exercised partial and complete clipping at the legacy build limits.
+The client reads the three schematic dimensions and shares the generation code's anchor, corner and frame placement calculations. The preview audit compared all 827 ordinary generators, 16 live generators and four volume removers against their expected extents. For live generators it checked every frame at the initial position and included the stationary base when present. All 847 matched. The two history-dependent removers and three landscape generators showed their labelled activation points while held. All 846 build-generating blocks have a footprint once placed, including the three procedural landscapes. The audit also exercised partial and complete clipping at the legacy build limits.
 
-An automated Minecraft client on Apple M2 OpenGL 4.1 captured the world framebuffer before and after the production render event and checked the HUD separately. Thirteen cases passed.
+An automated Minecraft client on Apple M2 OpenGL 4.1 captured the world framebuffer before and after the production render event and checked the HUD separately. Fourteen framebuffer cases passed. A separate key-input check kept Use down for 24 client ticks with the crosshair on the newly placed generator. The house stayed pending. Releasing Use and clicking again built the house and produced cobblestone at its expected first cell.
 
 | Client case | Framebuffer result |
 | --- | --- |
 | House in main hand, house in offhand, side-face placement, replaceable short grass | Green outline and **6 × 8 × 9** below the crosshair |
 | Player obstructing placement, volume remover clipped at Y 255 | Red outline and red explanatory HUD text |
 | Preview disabled, ray miss, empty hands with no pending generator nearby | Zero preview pixels in both the world and the HUD |
-| Empty-handed observer, pending house received with a full chunk | Green outline and **6 × 8 × 9** rendered above the generator. The test counted 456 world-label pixels. |
+| Empty-handed observer, pending house received with a full chunk | Green outline and **6 × 8 × 9** rendered above the generator. The test counted 368 world-label pixels. |
 | Pending generator removed, or preview disabled with a generator still present | Zero preview pixels |
 | Another pending generator received through an ordinary block update | The same outline and 456 world-label pixels appeared after the chunk mesh rebuilt. |
+| Placed checkerboard with one configured row | The empty-handed observer received the settings and drew the **32 × 1 × 32** outline and label. The capture contained 591 world-label pixels. [Checkerboard capture](research/landscape-preview.png) |
 
-Every nearby client can derive the pending box from ordinary chunk and block updates. The server stores the generator as its existing block ID. A block entity, owner record or preview packet is unnecessary. The test capture shows a player looking away from the pending house generator with both hands empty. [Framebuffer capture](research/placement-preview.png)
+Each client derives schematic and live footprints from the generator ID and position. The three landscape blocks additionally save the placer's settings in a block entity and send them with vanilla updates. The checkerboard test generated both far corners of its preview. The magnifier check included its Y 0–255 columns. A second player confirmed the cloud field, and the union of the actual cloud jobs matched the preview after a saved cursor was restored. An existing landscape block with no settings uses the original defaults. A cloud field in that case uses a position-derived seed. [Pending house capture](research/placement-preview.png)
 
-The client also registered a separate verification tab named `zz_imsm_fixture:late`. The sorted NeoForge category list contained the ten vanilla groups, the foreign tab and all 21 IMSM groups in their original sequence from `structures` through `livestructures`. The check prints the full list as `IMSM_TAB_TAIL_OK`. NeoForge draws its pinned search, hotbar, operator and inventory controls separately. The tab-order test ran in an isolated client with the verification tab. The complete NAS modpack was outside that run.
+Both client fixtures registered two foreign tabs. The model-data run exercised ordinary NeoForge ordering edges. The framebuffer run gave a foreign tab an explicit request to follow IMSM and gave the second foreign tab a dependency on the first. Both sorted lists preserved the foreign pair's order and ended with the 21 original IMSM categories from `structures` through `livestructures`. Each run printed the entire list as `IMSM_TAB_TAIL_OK`. NeoForge displays its pinned search, hotbar, operator and inventory controls separately. The tests used an isolated client installation.
 
 ## Behaviour differences and verification limits
 

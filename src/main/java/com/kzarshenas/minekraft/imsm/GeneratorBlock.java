@@ -18,7 +18,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 
-final class GeneratorBlock extends Block {
+class GeneratorBlock extends Block {
     final Imsm.Generator generator;
 
     GeneratorBlock(Imsm.Generator generator, Properties properties) {
@@ -63,7 +63,9 @@ final class GeneratorBlock extends Block {
                 if (player.mayBuild()) player.serverLevel().destroyBlock(pos, !player.isCreative(), player);
                 return;
             }
-            stack = ItemStack.EMPTY;
+            var plan = generator.landscape() ? LandscapeBlock.plan(player.level(), pos, generator.id()) : null;
+            Controls.activate(Generation.owner(player), generator, pos, ItemStack.EMPTY, plan);
+            return;
         }
         Controls.activate(Generation.owner(player), generator, pos, stack);
     }

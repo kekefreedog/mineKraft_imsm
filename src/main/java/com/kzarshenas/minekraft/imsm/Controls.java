@@ -16,6 +16,10 @@ import static net.minecraft.commands.Commands.*;
 
 final class Controls {
     static void activate(Generation.Owner owner, Imsm.Generator def, BlockPos pos, ItemStack held) {
+        activate(owner, def, pos, held, null);
+    }
+
+    static void activate(Generation.Owner owner, Imsm.Generator def, BlockPos pos, ItemStack held, LandscapePlan plan) {
         owner.clearPreview();
         var level = owner.level;
         String id = def.id();
@@ -46,7 +50,7 @@ final class Controls {
                 return;
             }
             level.removeBlock(pos,false);
-            owner.terrain.add(new Landscape(def,pos,owner));
+            owner.terrain.add(new Landscape(def,pos,owner,plan));
             return;
         }
 

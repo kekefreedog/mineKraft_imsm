@@ -4,7 +4,7 @@ Instant Massive Structures Mod for Minecraft Java Edition 1.21.1 and NeoForge **
 
 ## Build a structure
 
-Place a generator to mark the build site. Right-click the placed block with an empty hand or any item to start building on the server. Sneak-right-click or break it to cancel. In survival, a cancelled generator drops as an item. Anyone who can interact with the block can confirm it. The build and undo belong to the player who confirms. For example, use `/give @s minekraft_imsm:blockhouse` and place it on the ground. The 21 IMSM creative groups appear together at the end of the inventory tabs. **mk_imsm** is the first of these groups. Directional variants such as `publichospitalsmallwest` have their direction built into the template. Turning the player leaves that direction fixed.
+Place a generator to mark the build site. Release Use, then right-click the placed block with an empty hand or any item to start building on the server. Holding the placement button keeps the generator pending. Sneak-right-click or break it to cancel. In survival, a cancelled generator drops as an item. Anyone who can interact with the block can confirm it. The build and undo belong to the player who confirms. For example, use `/give @s minekraft_imsm:blockhouse` and place it on the ground. The 21 IMSM creative groups appear together at the end of the inventory tabs. **mk_imsm** is the first of these groups. Directional variants such as `publichospitalsmallwest` have their direction built into the template. Turning the player leaves that direction fixed.
 
 Set `generation.instantBuild = true` to restore the original controls. In this mode, normal placement starts the build on the next server tick. **Sneak-place** a generator to stage it. The following right-click controls then apply to ordinary schematic generators.
 
@@ -23,11 +23,11 @@ Hold a generator in either hand and aim at a block face. A green outline shows t
 
 The outline turns red when the client detects a blocked placement or a build limit. A partly clipped structure shows the writable dimensions. When the entire footprint is outside the build limits, the marker stays at the placement point. Existing terrain inside the outline is allowed because IMSM can build through it.
 
-Live generators show the initial frame and any stationary base. The four volume removers show the area they clear. The checkerboard, world magnifier, cloud field, undo and live-removal tools show a labelled activation point because their extent depends on server settings, randomness or the owner's history.
+Live generators show the initial frame and any stationary base. The four volume removers show the area they clear. While held, the three landscape generators show their activation point. Once placed, the checkerboard, world magnifier and cloud field show their full planned dimensions. The placer’s row count and magnifier scale are saved with the block. A cloud generator also saves its random seed, so another player can confirm exactly the layout everyone previewed. Undo and live removal mark the activation point for the player’s existing target.
 
-Once a generator is placed, everyone within 64 blocks can see its outline and a world label above the generator, even with empty hands. Pending generators survive chunk unloads and restarts. Existing generator blocks in migrated worlds are ready to preview and confirm. Removers retain their immediate placement behaviour.
+Once a generator is placed, everyone within 64 blocks can see its outline and a world label above the generator, even with empty hands. Pending generators survive chunk unloads and restarts. Existing generator blocks in migrated worlds are ready to preview and confirm. A migrated landscape block without saved settings uses the original default row count and scale. For clouds, its position supplies a repeatable seed. Removers retain their immediate placement behaviour.
 
-The preview is local to your client and enabled by default. Set `placementPreview = false` in `config/minekraft_imsm-client.toml` to hide both the outline and the dimensions. Previewing a placement sends no packets and places no blocks.
+The preview is local to your client and enabled by default. Set `placementPreview = false` in `config/minekraft_imsm-client.toml` to hide both the outline and the dimensions. Aiming sends no packets. Placed landscape settings travel with ordinary Minecraft chunk and block-entity updates.
 
 ## Undo, removers and commands
 

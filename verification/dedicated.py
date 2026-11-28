@@ -98,6 +98,7 @@ def run(args):
         server.command("forceload add -16 -32 159 15")
         server.command("forceload add 192 0")
         server.command("setblock 192 160 0 minekraft_imsm:blockhouse")
+        server.command("setblock 193 160 0 minekraft_imsm:blockcloud{Rows:2,Stride:64,Seed:12345L}")
         for name, x, probes in CASES:
             server.command(f"imsm generate {name} {x} 160 0")
             server.wait("Completed " + name)
@@ -125,6 +126,7 @@ def run(args):
         server.wait("Completed transporthighway2eastwest")
         assert_world(server, "if block 113 161 -17 stone if block 113 167 -30 glowstone", "resumed build")
         assert_world(server, "if block 192 160 0 minekraft_imsm:blockhouse if block 187 160 -7 air", "migrated generator still pending after restart")
+        assert_world(server, "if block 193 160 0 minekraft_imsm:blockcloud if data block 193 160 0 {Rows:2,Stride:64,Seed:12345L}", "cloud plan persisted across restart")
         server.command("imsm undo")
         server.wait("Completed removal of transporthighway2eastwest")
         assert_world(server, "if block 113 161 -17 air if block 113 167 -30 air", "resumed undo")

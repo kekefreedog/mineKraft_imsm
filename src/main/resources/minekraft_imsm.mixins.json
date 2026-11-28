@@ -4,5 +4,6 @@
   "package": "com.kzarshenas.minekraft.imsm.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": ["CreativeTabOrder"],
+  "client": ["PendingUseInput"],
   "injectors": { "defaultRequire": 1 }
 }

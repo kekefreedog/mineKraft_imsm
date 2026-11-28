@@ -3,6 +3,7 @@ allprojects {
     plugins.withId('net.neoforged.moddev') {
         neoForge.runs.create('modelCheck') {
             data()
+            systemProperty 'imsm.verifyTabOrder', 'true'
             gameDirectory.set(layout.projectDirectory.dir('build/verification/model'))
             programArguments.addAll('--mod', project.mod_id, '--client', '--output', file('build/verification/generated').absolutePath,
                 '--existing', file('src/main/resources').absolutePath)

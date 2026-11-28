@@ -52,6 +52,49 @@ public class ServerChecks {
         player.setItemInHand(InteractionHand.MAIN_HAND,stack);
         player.gameMode.useItemOn(player,level,stack,InteractionHand.MAIN_HAND,hit(pos));
     }
+    private static void landscapes() {
+        var pos = HOUSE.east(192);
+        for (String id : List.of("blockcheckerboard", "blockbigworld", "blockcloud")) {
+            a.rows.put(id, 1);
+            a.scale = 3;
+            place(alice,id,pos,false);
+            var plan = LandscapeBlock.plan(level,pos,id);
+            check(plan.rows() == 1 && b.terrain.isEmpty() && level.getBlockEntity(pos) instanceof LandscapeBlock.Settings,
+                id + " stores the plan without starting a job");
+            var saved = level.getBlockEntity(pos).getUpdateTag(level.registryAccess());
+            check(saved.getInt("Rows")==1 && saved.getLong("Seed")==plan.seed(),id + " settings available in chunk data");
+            var predicted = plan.bounds(id,pos,name -> Template.get(name).dimensions,level.getMinBuildHeight(),level.getMaxBuildHeight());
+            use(bob,pos,new ItemStack(Items.BOOK));
+            var job = b.terrain.removeFirst();
+            check(job.rows==1 && job.stride==plan.stride() && level.isEmptyBlock(pos),id + " confirms the placer's settings for another player");
+            if (id.equals("blockcloud")) {
+                var actual = new BuildBounds(level.getMinBuildHeight(),level.getMaxBuildHeight());
+                int count = 0;
+                boolean done;
+                do {
+                    done = job.step(b);
+                    var cloud = b.builds.removeLast();
+                    actual.include(cloud.template.dimensions.bounds(BlockPos.of(cloud.origin)));
+                    if (++count == 1) job = Imsm.JSON.fromJson(Imsm.JSON.toJson(job),Landscape.class);
+                } while (!done);
+                check(count==3 && actual.writable().equals(predicted.writable()),"cloud jobs match seeded preview across a saved cursor");
+            } else {
+                int side = plan.stride() * 2;
+                var low = id.equals("blockbigworld") ? pos.atY(0) : pos;
+                var high = low.offset(side-1,id.equals("blockbigworld") ? 255 : 0,side-1);
+                check(predicted.writable().equals(net.minecraft.world.level.levelgen.structure.BoundingBox.fromCorners(low,high)),
+                    id + " previews the legacy spiral extents");
+                if (id.equals("blockcheckerboard")) {
+                    while (!job.step(b)) { /* drain three tiles */ }
+                    check(level.getBlockState(pos.offset(31,0,31)).is(Blocks.COAL_BLOCK)
+                        && level.getBlockState(pos.offset(31,0,0)).is(Blocks.WHITE_WOOL),"confirmed checkerboard writes both far corners");
+                }
+            }
+            a.rows.remove(id);
+        }
+        a.scale = 2;
+    }
+
     @SubscribeEvent public static void commands(RegisterCommandsEvent event) {
         event.getDispatcher().register(Commands.literal("imsmtest").requires(s -> s.hasPermission(4)).executes(ctx -> {
             level = ctx.getSource().getLevel();
@@ -107,6 +150,7 @@ public class ServerChecks {
                 check(b.last != null && b.last.name.equals("blockhouse") && level.isEmptyBlock(staged),"instantBuild activates without confirmation");
                 b.builds.clear(); b.last=null;
                 Imsm.INSTANT_BUILD.set(false);
+                landscapes();
 
                 place(bob,"blockhouse",HOUSE,false);
                 place(bob,"blockgianttree",TREE,false);

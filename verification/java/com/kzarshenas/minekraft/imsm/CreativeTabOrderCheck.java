@@ -17,11 +17,18 @@ import net.neoforged.neoforge.registries.RegisterEvent;
 @EventBusSubscriber(modid = Imsm.ID, value = Dist.CLIENT)
 public class CreativeTabOrderCheck {
     private static final ResourceLocation FOREIGN = ResourceLocation.fromNamespaceAndPath("zz_imsm_fixture", "late");
+    private static final ResourceLocation AFTER = ResourceLocation.fromNamespaceAndPath("zz_imsm_fixture", "after_late");
     @SubscribeEvent
     public static void register(RegisterEvent event) {
-        if (!Boolean.getBoolean("imsm.verifyPreview")) return;
-        event.register(Registries.CREATIVE_MODE_TAB, FOREIGN, () -> CreativeModeTab.builder()
-            .icon(Items.STONE::getDefaultInstance).displayItems((args, output) -> output.accept(Items.STONE)).build());
+        boolean conflict = Boolean.getBoolean("imsm.verifyPreview");
+        if (!conflict && !Boolean.getBoolean("imsm.verifyTabOrder")) return;
+        event.register(Registries.CREATIVE_MODE_TAB, FOREIGN, () -> {
+            var builder = CreativeModeTab.builder();
+            if (conflict) builder.withTabsBefore(ResourceLocation.fromNamespaceAndPath(Imsm.ID, "livestructures"));
+            return builder.icon(Items.STONE::getDefaultInstance).displayItems((args, output) -> output.accept(Items.STONE)).build();
+        });
+        event.register(Registries.CREATIVE_MODE_TAB, AFTER, () -> CreativeModeTab.builder().withTabsBefore(FOREIGN)
+            .icon(Items.GRASS_BLOCK::getDefaultInstance).displayItems((args, output) -> output.accept(Items.GRASS_BLOCK)).build());
     }
 
     static void check() {
@@ -31,7 +38,7 @@ public class CreativeTabOrderCheck {
             expected = JsonParser.parseReader(reader).getAsJsonObject().keySet().stream()
                 .map(id -> ResourceLocation.fromNamespaceAndPath(Imsm.ID, id)).toList();
         } catch (java.io.IOException ex) { throw new java.io.UncheckedIOException(ex); }
-        if (expected.size() != 21 || !sorted.contains(FOREIGN) || !sorted.subList(sorted.size()-21,sorted.size()).equals(expected))
+        if (expected.size() != 21 || sorted.indexOf(FOREIGN) < 0 || sorted.indexOf(AFTER) <= sorted.indexOf(FOREIGN) || !sorted.subList(sorted.size()-21,sorted.size()).equals(expected))
             throw new AssertionError(sorted);
         System.out.println("IMSM_TAB_TAIL_OK " + sorted);
     }

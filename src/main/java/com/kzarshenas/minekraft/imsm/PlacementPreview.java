@@ -5,6 +5,8 @@ import java.io.UncheckedIOException;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.CompletableFuture;
+import java.util.function.Supplier;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.ByteBufferBuilder;
 import com.mojang.blaze3d.vertex.VertexConsumer;
@@ -22,7 +24,7 @@ import net.minecraft.nbt.visitors.FieldSelector;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.context.BlockPlaceContext;
-import net.minecraft.world.level.Level;
+import net.minecraft.Util;
 import net.minecraft.world.level.chunk.LevelChunk;
 import net.minecraft.core.SectionPos;
 import net.neoforged.neoforge.event.level.ChunkEvent;
@@ -81,25 +83,45 @@ public final class PlacementPreview {
     }
 
     static Preview describe(Imsm.Generator def, BlockPos pos, boolean canPlace, int minBuildY, int maxBuildY) {
-        var box = footprint(def, pos);
-        boolean marker = def.template() == null && def.remove() == null;
-        int minY = Math.max(minBuildY, Generation.MIN_GENERATION_Y);
-        int maxY = Math.min(maxBuildY - 1, Generation.MAX_GENERATION_Y);
-        int limit = Level.MAX_LEVEL_SIZE;
-        boolean clipped = !marker && (box.minY() < minY || box.maxY() > maxY || box.minX() < -limit
-            || box.minZ() < -limit || box.maxX() >= limit || box.maxZ() >= limit);
-        if (clipped) {
-            if (box.maxY() < minY || box.minY() > maxY || box.maxX() < -limit || box.minX() >= limit
-                    || box.maxZ() < -limit || box.minZ() >= limit)
-                return new Preview(new BoundingBox(pos), false, Component.translatable("preview.minekraft_imsm.outside"));
-            box = new BoundingBox(Math.max(-limit, box.minX()), Math.max(minY, box.minY()), Math.max(-limit, box.minZ()),
-                Math.min(limit - 1, box.maxX()), Math.min(maxY, box.maxY()), Math.min(limit - 1, box.maxZ()));
+        if (def.template() == null && def.remove() == null) {
+            var label = Component.translatable("preview.minekraft_imsm." + def.id());
+            if (!canPlace) label.append(Component.translatable("preview.minekraft_imsm.blocked"));
+            return new Preview(new BoundingBox(pos), canPlace, label);
         }
-        var label = marker ? Component.translatable("preview.minekraft_imsm." + def.id())
-            : Component.translatable("preview.minekraft_imsm.size", box.getXSpan(), box.getYSpan(), box.getZSpan());
+        var bounds = new BuildBounds(minBuildY, maxBuildY);
+        bounds.include(footprint(def, pos));
+        return describe(bounds, pos, canPlace);
+    }
+
+    private static Preview describe(BuildBounds bounds, BlockPos pos, boolean canPlace) {
+        var box = bounds.writable();
+        if (box == null) return new Preview(new BoundingBox(pos), false, Component.translatable("preview.minekraft_imsm.outside"));
+        var label = Component.translatable("preview.minekraft_imsm.size", box.getXSpan(), box.getYSpan(), box.getZSpan());
         if (!canPlace) label.append(Component.translatable("preview.minekraft_imsm.blocked"));
-        else if (clipped) label.append(Component.translatable("preview.minekraft_imsm.clipped"));
-        return new Preview(box, canPlace && !clipped, label);
+        else if (bounds.clipped()) label.append(Component.translatable("preview.minekraft_imsm.clipped"));
+        return new Preview(box, canPlace && !bounds.clipped(), label);
+    }
+
+    static Preview staged(ClientLevel level, Imsm.Generator def, BlockPos pos, PendingGenerators.Entry cached) {
+        int minY = level.getMinBuildHeight(), maxY = level.getMaxBuildHeight();
+        if (!def.landscape()) return describe(def, pos, true, minY, maxY);
+        var plan = LandscapeBlock.plan(level, pos, def.id());
+        if (!plan.equals(cached.plan)) {
+            cached.plan = plan;
+            // Read the six headers on the client thread. Workers use immutable geometry only.
+            var sizes = new HashMap<String, SchematicSize>();
+            if (def.id().equals("blockcloud")) LandscapePlan.CLOUDS.forEach(name -> sizes.put(name, size(name)));
+            Supplier<BuildBounds> compute = () -> plan.bounds(def.id(), pos, sizes::get, minY, maxY);
+            cached.bounds = plan.rows() > 64 ? CompletableFuture.supplyAsync(compute, Util.backgroundExecutor())
+                : CompletableFuture.completedFuture(compute.get());
+        }
+        var bounds = cached.bounds.getNow(null);
+        return bounds == null ? null : describe(bounds, pos, true);
+    }
+
+    public static boolean targetsPending(Minecraft mc, BlockHitResult hit) {
+        return mc.level != null && mc.level.getBlockState(hit.getBlockPos()).getBlock() instanceof GeneratorBlock target
+            && target.generator.stagesBuild() && !Imsm.INSTANT_BUILD.get();
     }
 
     static Preview aimed(Minecraft mc) {
@@ -107,8 +129,7 @@ public final class PlacementPreview {
         var level = mc.level;
         if (player == null || level == null || mc.screen != null || mc.options.hideGui || !Imsm.PLACEMENT_PREVIEW.get()
                 || !(mc.hitResult instanceof BlockHitResult hit) || hit.getType() != HitResult.Type.BLOCK) return null;
-        if (level.getBlockState(hit.getBlockPos()).getBlock() instanceof GeneratorBlock target
-                && target.generator.stagesBuild() && !Imsm.INSTANT_BUILD.get()) return null;
+        if (targetsPending(mc, hit)) return null;
         for (var hand : InteractionHand.values()) {
             var stack = player.getItemInHand(hand);
             if (!(stack.getItem() instanceof GeneratorBlock.Item item)) continue;
@@ -139,14 +160,16 @@ public final class PlacementPreview {
             var chunk = mc.level.getChunkSource().getChunkNow(x, z);
             var positions = chunk == null ? null : PendingGenerators.positions(chunk);
             if (positions == null) continue;
-            for (var it = positions.iterator(); it.hasNext();) {
-                var pos = it.next();
+            for (var it = positions.entrySet().iterator(); it.hasNext();) {
+                var entry = it.next();
+                var pos = entry.getKey();
                 if (!(chunk.getBlockState(pos).getBlock() instanceof GeneratorBlock block) || !block.generator.stagesBuild()) {
                     it.remove();
                     continue;
                 }
                 if (pos.distToCenterSqr(camera) > PENDING_DISTANCE * PENDING_DISTANCE) continue;
-                var preview = describe(block.generator, pos, true, mc.level.getMinBuildHeight(), mc.level.getMaxBuildHeight());
+                var preview = staged(mc.level, block.generator, pos, entry.getValue());
+                if (preview == null) continue;
                 if (!event.getFrustum().isVisible(AABB.of(preview.box()).minmax(new AABB(pos).inflate(1)))) continue;
                 var pose = event.getPoseStack();
                 preview.draw(pose, BUFFERS.getBuffer(RenderType.lines()), camera);
