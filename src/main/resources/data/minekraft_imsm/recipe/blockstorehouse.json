@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "%&%",
+    "%&%",
+    "***"
+  ],
+  "key": {
+    "&": [
+      {
+        "item": "minecraft:acacia_planks"
+      },
+      {
+        "item": "minecraft:birch_planks"
+      },
+      {
+        "item": "minecraft:dark_oak_planks"
+      },
+      {
+        "item": "minecraft:jungle_planks"
+      },
+      {
+        "item": "minecraft:oak_planks"
+      },
+      {
+        "item": "minecraft:spruce_planks"
+      }
+    ],
+    "*": {
+      "item": "minecraft:cobblestone"
+    },
+    "%": [
+      {
+        "item": "minecraft:birch_log"
+      },
+      {
+        "item": "minecraft:birch_wood"
+      },
+      {
+        "item": "minecraft:jungle_log"
+      },
+      {
+        "item": "minecraft:jungle_wood"
+      },
+      {
+        "item": "minecraft:oak_log"
+      },
+      {
+        "item": "minecraft:oak_wood"
+      },
+      {
+        "item": "minecraft:spruce_log"
+      },
+      {
+        "item": "minecraft:spruce_wood"
+      }
+    ]
+  },
+  "result": {
+    "id": "minekraft_imsm:blockstorehouse",
+    "count": 1
+  }
+}

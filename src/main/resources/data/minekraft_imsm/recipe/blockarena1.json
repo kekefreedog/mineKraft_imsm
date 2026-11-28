@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "&&&",
+    "&%&",
+    "&&&"
+  ],
+  "key": {
+    "&": {
+      "item": "minecraft:cobblestone"
+    },
+    "%": [
+      {
+        "item": "minecraft:red_sand"
+      },
+      {
+        "item": "minecraft:sand"
+      }
+    ]
+  },
+  "result": {
+    "id": "minekraft_imsm:blockarena1",
+    "count": 1
+  }
+}

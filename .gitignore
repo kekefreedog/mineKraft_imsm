@@ -1,0 +1,7 @@
+build/
+.gradle/
+run/
+*.log
+/reference/
+.DS_Store
+__pycache__/

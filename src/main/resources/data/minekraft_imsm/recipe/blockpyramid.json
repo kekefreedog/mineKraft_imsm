@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " % ",
+    " * ",
+    "*&*"
+  ],
+  "key": {
+    "&": {
+      "item": "minecraft:glowstone"
+    },
+    "*": [
+      {
+        "item": "minecraft:chiseled_sandstone"
+      },
+      {
+        "item": "minecraft:cut_sandstone"
+      },
+      {
+        "item": "minecraft:sandstone"
+      }
+    ],
+    "%": {
+      "item": "minecraft:torch"
+    }
+  },
+  "result": {
+    "id": "minekraft_imsm:blockpyramid",
+    "count": 1
+  }
+}

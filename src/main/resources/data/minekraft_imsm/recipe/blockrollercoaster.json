@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "%%%",
+    "&*&",
+    "%%%"
+  ],
+  "key": {
+    "&": {
+      "item": "minecraft:rail"
+    },
+    "*": {
+      "item": "minecraft:powered_rail"
+    },
+    "%": [
+      {
+        "item": "minecraft:birch_log"
+      },
+      {
+        "item": "minecraft:birch_wood"
+      },
+      {
+        "item": "minecraft:jungle_log"
+      },
+      {
+        "item": "minecraft:jungle_wood"
+      },
+      {
+        "item": "minecraft:oak_log"
+      },
+      {
+        "item": "minecraft:oak_wood"
+      },
+      {
+        "item": "minecraft:spruce_log"
+      },
+      {
+        "item": "minecraft:spruce_wood"
+      }
+    ]
+  },
+  "result": {
+    "id": "minekraft_imsm:blockrollercoaster",
+    "count": 1
+  }
+}

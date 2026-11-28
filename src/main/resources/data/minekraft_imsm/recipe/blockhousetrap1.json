@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "*&*",
+    "***"
+  ],
+  "key": {
+    "&": {
+      "item": "minekraft_imsm:blockhouse"
+    },
+    "*": {
+      "item": "minecraft:lava_bucket"
+    }
+  },
+  "result": {
+    "id": "minekraft_imsm:blockhousetrap1",
+    "count": 1
+  }
+}

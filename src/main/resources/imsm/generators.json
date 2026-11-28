@@ -1,0 +1,9459 @@
+[
+  {
+    "id": "livestructureremover",
+    "tab": "remover"
+  },
+  {
+    "id": "decorationgrassnortheastsouthwest",
+    "tab": "decoration",
+    "template": "decorationgrassnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparkeast",
+    "tab": "decoration",
+    "template": "decorationparkeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparkinggarageeast",
+    "tab": "decoration",
+    "template": "decorationparkinggarageeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparkinggaragenorth",
+    "tab": "decoration",
+    "template": "decorationparkinggaragenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparkinggaragesouth",
+    "tab": "decoration",
+    "template": "decorationparkinggaragesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparkinggaragewest",
+    "tab": "decoration",
+    "template": "decorationparkinggaragewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparkinglotseast",
+    "tab": "decoration",
+    "template": "decorationparkinglotseast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparkinglotsnorth",
+    "tab": "decoration",
+    "template": "decorationparkinglotsnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparkinglotssouth",
+    "tab": "decoration",
+    "template": "decorationparkinglotssouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparkinglotswest",
+    "tab": "decoration",
+    "template": "decorationparkinglotswest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparknorth",
+    "tab": "decoration",
+    "template": "decorationparknorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparksouth",
+    "tab": "decoration",
+    "template": "decorationparksouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationparkwest",
+    "tab": "decoration",
+    "template": "decorationparkwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationplazafountainnortheastsouthwest",
+    "tab": "decoration",
+    "template": "decorationplazafountainnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationplazanortheastsouthwest",
+    "tab": "decoration",
+    "template": "decorationplazanortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationsoccerstadiumeastwest",
+    "tab": "decoration",
+    "template": "decorationsoccerstadiumeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationsoccerstadiumnorthsouth",
+    "tab": "decoration",
+    "template": "decorationsoccerstadiumnorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationsquarenortheastsouthwest",
+    "tab": "decoration",
+    "template": "decorationsquarenortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationsquaretreeeast",
+    "tab": "decoration",
+    "template": "decorationsquaretreeeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationsquaretreenorth",
+    "tab": "decoration",
+    "template": "decorationsquaretreenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationsquaretreesouth",
+    "tab": "decoration",
+    "template": "decorationsquaretreesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "decorationsquaretreewest",
+    "tab": "decoration",
+    "template": "decorationsquaretreewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "foodcarrotseastwest",
+    "tab": "food",
+    "template": "foodcarrotseastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "foodcarrotsnorthsouth",
+    "tab": "food",
+    "template": "foodcarrotsnorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "foodfarmeast",
+    "tab": "food",
+    "template": "foodfarmeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "foodfarmnorth",
+    "tab": "food",
+    "template": "foodfarmnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "foodfarmsouth",
+    "tab": "food",
+    "template": "foodfarmsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "foodfarmwest",
+    "tab": "food",
+    "template": "foodfarmwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "foodpotatoesnortheastsouthwest",
+    "tab": "food",
+    "template": "foodpotatoesnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "foodstableeastwest",
+    "tab": "food",
+    "template": "foodstableeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "foodstablenorthsouth",
+    "tab": "food",
+    "template": "foodstablenorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "foodwheatnortheastsouthwest",
+    "tab": "food",
+    "template": "foodwheatnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densityblueeast",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densityblueeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitybluenorth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitybluenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitybluesouth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitybluesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitybluewest",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitybluewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitybrickeast",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitybrickeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitybricknorth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitybricknorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitybricksouth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitybricksouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitybrickwest",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitybrickwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitychimneyeast",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitychimneyeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitychimneynorth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitychimneynorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitychimneysouth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitychimneysouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitychimneywest",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitychimneywest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitycomputerchipeast",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitycomputerchipeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitycomputerchipnorth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitycomputerchipnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitycomputerchipsouth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitycomputerchipsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitycomputerchipwest",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitycomputerchipwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitygreeneast",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitygreeneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitygreennorth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitygreennorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitygreensouth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitygreensouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitygreenwest",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitygreenwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitylightblueeast",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitylightblueeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitylightbluenorth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitylightbluenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitylightbluesouth",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitylightbluesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industryhigh_densitylightbluewest",
+    "tab": "industryhigh_density",
+    "template": "industryhigh_densitylightbluewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_density3dprintingeast",
+    "tab": "industrylow_density",
+    "template": "industrylow_density3dprintingeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_density3dprintingnorth",
+    "tab": "industrylow_density",
+    "template": "industrylow_density3dprintingnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_density3dprintingsouth",
+    "tab": "industrylow_density",
+    "template": "industrylow_density3dprintingsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_density3dprintingwest",
+    "tab": "industrylow_density",
+    "template": "industrylow_density3dprintingwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densityblueeast",
+    "tab": "industrylow_density",
+    "template": "industrylow_densityblueeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybluenorth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybluenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybluesouth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybluesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybluewest",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybluewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrickeast",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrickeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrickeastwest",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrickeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybricknorth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybricknorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybricknorthsouth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybricknorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybricksouth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybricksouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrickwest",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrickwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrowneast2",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrowneast2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrowneast",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrowneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrownnorth2",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrownnorth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrownnorth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrownnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrownsouth2",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrownsouth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrownsouth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrownsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrownwest2",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrownwest2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitybrownwest",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitybrownwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitychimneyeast",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitychimneyeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitychimneynorth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitychimneynorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitychimneysouth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitychimneysouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitychimneywest",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitychimneywest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitygreeneast",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitygreeneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitygreennorth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitygreennorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitygreensouth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitygreensouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitygreenwest",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitygreenwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densityironeast",
+    "tab": "industrylow_density",
+    "template": "industrylow_densityironeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densityironnorth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densityironnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densityironsouth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densityironsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densityironwest",
+    "tab": "industrylow_density",
+    "template": "industrylow_densityironwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densityparabolicantennaeast",
+    "tab": "industrylow_density",
+    "template": "industrylow_densityparabolicantennaeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densityparabolicantennanorth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densityparabolicantennanorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densityparabolicantennasouth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densityparabolicantennasouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densityparabolicantennawest",
+    "tab": "industrylow_density",
+    "template": "industrylow_densityparabolicantennawest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitytanknortheastsouthwest",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitytanknortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitytelescopeeast",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitytelescopeeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitytelescopenorth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitytelescopenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitytelescopesouth",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitytelescopesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrylow_densitytelescopewest",
+    "tab": "industrylow_density",
+    "template": "industrylow_densitytelescopewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densityblueeast",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densityblueeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybluenorth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybluenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybluesouth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybluesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybluewest",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybluewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybrickeast",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybrickeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybricknorth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybricknorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybricksouth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybricksouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybrickwest",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybrickwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybrowneast",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybrowneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybrownnorth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybrownnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybrownsouth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybrownsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitybrownwest",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitybrownwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitychemicalpresseastwest",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitychemicalpresseastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitychemicalpressnorthsouth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitychemicalpressnorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitychimneyeast",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitychimneyeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitychimneynorth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitychimneynorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitychimneysouth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitychimneysouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitychimneywest",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitychimneywest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitygreeneast",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitygreeneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitygreennorth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitygreennorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitygreensouth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitygreensouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitygreenwest",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitygreenwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densityiceeast",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densityiceeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densityicenorth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densityicenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densityicesouth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densityicesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densityicewest",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densityicewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitysandstoneeast",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitysandstoneeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitysandstonenorth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitysandstonenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitysandstonesouth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitysandstonesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitysandstonewest",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitysandstonewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitytankeast",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitytankeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitytanknorth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitytanknorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitytanksouth",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitytanksouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "industrymedium_densitytankwest",
+    "tab": "industrymedium_density",
+    "template": "industrymedium_densitytankwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densitybrickeastwest",
+    "tab": "office",
+    "template": "officehigh_densitybrickeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densitybricknorthsouth",
+    "tab": "office",
+    "template": "officehigh_densitybricknorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densitycyaneast",
+    "tab": "office",
+    "template": "officehigh_densitycyaneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densitycyannorth",
+    "tab": "office",
+    "template": "officehigh_densitycyannorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densitycyansouth",
+    "tab": "office",
+    "template": "officehigh_densitycyansouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densitycyanwest",
+    "tab": "office",
+    "template": "officehigh_densitycyanwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densityholeontopeast",
+    "tab": "office",
+    "template": "officehigh_densityholeontopeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densityholeontopnorth",
+    "tab": "office",
+    "template": "officehigh_densityholeontopnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densityholeontopsouth",
+    "tab": "office",
+    "template": "officehigh_densityholeontopsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densityholeontopwest",
+    "tab": "office",
+    "template": "officehigh_densityholeontopwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densitylightblueeastwest",
+    "tab": "office",
+    "template": "officehigh_densitylightblueeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densitylightbluenorthsouth",
+    "tab": "office",
+    "template": "officehigh_densitylightbluenorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densityspirolbuildingeast",
+    "tab": "office",
+    "template": "officehigh_densityspirolbuildingeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densityspirolbuildingnorth",
+    "tab": "office",
+    "template": "officehigh_densityspirolbuildingnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densityspirolbuildingsouth",
+    "tab": "office",
+    "template": "officehigh_densityspirolbuildingsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officehigh_densityspirolbuildingwest",
+    "tab": "office",
+    "template": "officehigh_densityspirolbuildingwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densityblueeast",
+    "tab": "office",
+    "template": "officelow_densityblueeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitybluenorth",
+    "tab": "office",
+    "template": "officelow_densitybluenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitybluesouth",
+    "tab": "office",
+    "template": "officelow_densitybluesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitybluewest",
+    "tab": "office",
+    "template": "officelow_densitybluewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitygreeneast",
+    "tab": "office",
+    "template": "officelow_densitygreeneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitygreennorth",
+    "tab": "office",
+    "template": "officelow_densitygreennorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitygreensouth",
+    "tab": "office",
+    "template": "officelow_densitygreensouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitygreenwest",
+    "tab": "office",
+    "template": "officelow_densitygreenwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitywhiteeast",
+    "tab": "office",
+    "template": "officelow_densitywhiteeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitywhitenorth",
+    "tab": "office",
+    "template": "officelow_densitywhitenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitywhitesouth",
+    "tab": "office",
+    "template": "officelow_densitywhitesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densitywhitewest",
+    "tab": "office",
+    "template": "officelow_densitywhitewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densityyelloweast",
+    "tab": "office",
+    "template": "officelow_densityyelloweast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densityyellownorth",
+    "tab": "office",
+    "template": "officelow_densityyellownorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densityyellowsouth",
+    "tab": "office",
+    "template": "officelow_densityyellowsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officelow_densityyellowwest",
+    "tab": "office",
+    "template": "officelow_densityyellowwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitycyaneast",
+    "tab": "office",
+    "template": "officemedium_densitycyaneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitycyannorth",
+    "tab": "office",
+    "template": "officemedium_densitycyannorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitycyansouth",
+    "tab": "office",
+    "template": "officemedium_densitycyansouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitycyanwest",
+    "tab": "office",
+    "template": "officemedium_densitycyanwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitylightblueeast",
+    "tab": "office",
+    "template": "officemedium_densitylightblueeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitylightbluenorth",
+    "tab": "office",
+    "template": "officemedium_densitylightbluenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitylightbluesouth",
+    "tab": "office",
+    "template": "officemedium_densitylightbluesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitylightbluewest",
+    "tab": "office",
+    "template": "officemedium_densitylightbluewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitypinkeast",
+    "tab": "office",
+    "template": "officemedium_densitypinkeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitypinknorth",
+    "tab": "office",
+    "template": "officemedium_densitypinknorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitypinksouth",
+    "tab": "office",
+    "template": "officemedium_densitypinksouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitypinkwest",
+    "tab": "office",
+    "template": "officemedium_densitypinkwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitysandstoneeast",
+    "tab": "office",
+    "template": "officemedium_densitysandstoneeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitysandstonenorth",
+    "tab": "office",
+    "template": "officemedium_densitysandstonenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitysandstonesouth",
+    "tab": "office",
+    "template": "officemedium_densitysandstonesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "officemedium_densitysandstonewest",
+    "tab": "office",
+    "template": "officemedium_densitysandstonewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicfireservicebigeast",
+    "tab": "public",
+    "template": "publicfireservicebigeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicfireservicebignorth",
+    "tab": "public",
+    "template": "publicfireservicebignorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicfireservicebigsouth",
+    "tab": "public",
+    "template": "publicfireservicebigsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicfireservicebigwest",
+    "tab": "public",
+    "template": "publicfireservicebigwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicfireservicesmalleast",
+    "tab": "public",
+    "template": "publicfireservicesmalleast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicfireservicesmallnorth",
+    "tab": "public",
+    "template": "publicfireservicesmallnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicfireservicesmallsouth",
+    "tab": "public",
+    "template": "publicfireservicesmallsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicfireservicesmallwest",
+    "tab": "public",
+    "template": "publicfireservicesmallwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publichospitalbigeast",
+    "tab": "public",
+    "template": "publichospitalbigeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publichospitalbignorth",
+    "tab": "public",
+    "template": "publichospitalbignorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publichospitalbigsouth",
+    "tab": "public",
+    "template": "publichospitalbigsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publichospitalbigwest",
+    "tab": "public",
+    "template": "publichospitalbigwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publichospitalsmalleast",
+    "tab": "public",
+    "template": "publichospitalsmalleast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publichospitalsmallnorth",
+    "tab": "public",
+    "template": "publichospitalsmallnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publichospitalsmallsouth",
+    "tab": "public",
+    "template": "publichospitalsmallsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publichospitalsmallwest",
+    "tab": "public",
+    "template": "publichospitalsmallwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publiclibraryeastwest",
+    "tab": "public",
+    "template": "publiclibraryeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publiclibrarynorthsouth",
+    "tab": "public",
+    "template": "publiclibrarynorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicpolicebigeast",
+    "tab": "public",
+    "template": "publicpolicebigeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicpolicebignorth",
+    "tab": "public",
+    "template": "publicpolicebignorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicpolicebigsouth",
+    "tab": "public",
+    "template": "publicpolicebigsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicpolicebigwest",
+    "tab": "public",
+    "template": "publicpolicebigwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicpolicesmalleast",
+    "tab": "public",
+    "template": "publicpolicesmalleast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicpolicesmallnorth",
+    "tab": "public",
+    "template": "publicpolicesmallnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicpolicesmallsouth",
+    "tab": "public",
+    "template": "publicpolicesmallsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicpolicesmallwest",
+    "tab": "public",
+    "template": "publicpolicesmallwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicschoolbignortheast",
+    "tab": "public",
+    "template": "publicschoolbignortheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicschoolbignorthwest",
+    "tab": "public",
+    "template": "publicschoolbignorthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicschoolbigsoutheast",
+    "tab": "public",
+    "template": "publicschoolbigsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicschoolbigsouthwest",
+    "tab": "public",
+    "template": "publicschoolbigsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicschoolsmallnortheast",
+    "tab": "public",
+    "template": "publicschoolsmallnortheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicschoolsmallnorthwest",
+    "tab": "public",
+    "template": "publicschoolsmallnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicschoolsmallsoutheast",
+    "tab": "public",
+    "template": "publicschoolsmallsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicschoolsmallsouthwest",
+    "tab": "public",
+    "template": "publicschoolsmallsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publictownhallbigeastwest",
+    "tab": "public",
+    "template": "publictownhallbigeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publictownhallbignorthsouth",
+    "tab": "public",
+    "template": "publictownhallbignorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publictownhallsmalleast",
+    "tab": "public",
+    "template": "publictownhallsmalleast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publictownhallsmallnorth",
+    "tab": "public",
+    "template": "publictownhallsmallnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publictownhallsmallsouth",
+    "tab": "public",
+    "template": "publictownhallsmallsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publictownhallsmallwest",
+    "tab": "public",
+    "template": "publictownhallsmallwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicuniversityeast",
+    "tab": "public",
+    "template": "publicuniversityeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicuniversitynorth",
+    "tab": "public",
+    "template": "publicuniversitynorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicuniversitysouth",
+    "tab": "public",
+    "template": "publicuniversitysouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "publicuniversitywest",
+    "tab": "public",
+    "template": "publicuniversitywest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densityblocknortheastsouthwest",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densityblocknortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitybrickbigeast",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitybrickbigeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitybrickbignorth",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitybrickbignorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitybrickbigsouth",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitybrickbigsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitybrickbigwest",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitybrickbigwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitybricksmallnortheastsouthwest",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitybricksmallnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitygreyeast",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitygreyeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitygreynorth",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitygreynorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitygreysouth",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitygreysouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitygreywest",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitygreywest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitymoderneast",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitymoderneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitymodernnorth",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitymodernnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitymodernsouth",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitymodernsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitymodernwest",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitymodernwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densityredeastwest",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densityredeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densityrednorthsouth",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densityrednorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densityroundnortheastsouthwest",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densityroundnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitystoneeast2",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitystoneeast2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitystoneeast",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitystoneeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitystonenorth2",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitystonenorth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitystonenorth",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitystonenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitystonesouth2",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitystonesouth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitystonesouth",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitystonesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitystonewest2",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitystonewest2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densitystonewest",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densitystonewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalenormous_densityyellownortheastsouthwest",
+    "tab": "residentalenormous_density",
+    "template": "residentalenormous_densityyellownortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityblueeast",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityblueeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityblueeastwest",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityblueeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitybluenorth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitybluenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitybluenorthsouth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitybluenorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitybluesouth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitybluesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitybluewest",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitybluewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitybrickeast",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitybrickeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitybrickeastwest",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitybrickeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitybricknorth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitybricknorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitybricknorthsouth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitybricknorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitybricksouth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitybricksouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitybrickwest",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitybrickwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitygreengreyeast",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitygreengreyeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitygreengreynorth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitygreengreynorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitygreengreysouth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitygreengreysouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitygreengreywest",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitygreengreywest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityredcornernortheast",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityredcornernortheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityredcornernorthwest",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityredcornernorthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityredcornersoutheast",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityredcornersoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityredcornersouthwest",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityredcornersouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityredyelloweast",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityredyelloweast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityredyellownorth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityredyellownorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityredyellowsouth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityredyellowsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityredyellowwest",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityredyellowwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitystoneeast2",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitystoneeast2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitystoneeast",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitystoneeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitystonenorth2",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitystonenorth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitystonenorth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitystonenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitystonesouth2",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitystonesouth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitystonesouth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitystonesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitystonewest2",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitystonewest2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densitystonewest",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densitystonewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityyelloweast",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityyelloweast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityyellownorth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityyellownorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityyellowsouth",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityyellowsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalhigh_densityyellowwest",
+    "tab": "residentalhigh_density",
+    "template": "residentalhigh_densityyellowwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitybeigeeast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitybeigeeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitybeigenorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitybeigenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitybeigesouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitybeigesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitybeigewest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitybeigewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitycyaneast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitycyaneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitycyannorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitycyannorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitycyansouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitycyansouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitycyanwest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitycyanwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitygreeneast2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitygreeneast2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitygreeneast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitygreeneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitygreennorth2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitygreennorth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitygreennorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitygreennorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitygreensouth2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitygreensouth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitygreensouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitygreensouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitygreenwest2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitygreenwest2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitygreenwest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitygreenwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightblueeast2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightblueeast2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightblueeast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightblueeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightbluenorth2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightbluenorth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightbluenorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightbluenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightbluesouth2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightbluesouth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightbluesouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightbluesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightbluewest2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightbluewest2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightbluewest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightbluewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightgreyeast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightgreyeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightgreynorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightgreynorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightgreysouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightgreysouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitylightgreywest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitylightgreywest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitymoderneast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitymoderneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitymodernnorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitymodernnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitymodernsouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitymodernsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitymodernwest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitymodernwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityorangeeast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityorangeeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityorangenorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityorangenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityorangesouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityorangesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityorangewest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityorangewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityredeast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityredeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityrednorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityrednorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityredsouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityredsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityredwest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityredwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitystoneeast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitystoneeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitystonenorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitystonenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitystonesouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitystonesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitystonewest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitystonewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitywhiteeast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitywhiteeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitywhitenorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitywhitenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitywhitesouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitywhitesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitywhitewest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitywhitewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitywoodeast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitywoodeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitywoodnorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitywoodnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitywoodsouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitywoodsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densitywoodwest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densitywoodwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityyelloweast2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityyelloweast2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityyelloweast",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityyelloweast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityyellownorth2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityyellownorth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityyellownorth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityyellownorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityyellowsouth2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityyellowsouth2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityyellowsouth",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityyellowsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityyellowwest2",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityyellowwest2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentallow_densityyellowwest",
+    "tab": "residentallow_density",
+    "template": "residentallow_densityyellowwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitybluegreeneast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitybluegreeneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitybluegreennorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitybluegreennorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitybluegreensouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitybluegreensouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitybluegreenwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitybluegreenwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityblueredeast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityblueredeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitybluerednorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitybluerednorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityblueredsouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityblueredsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityblueredwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityblueredwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitybrickeast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitybrickeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitybricknorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitybricknorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitybricksouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitybricksouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitybrickwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitybrickwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityhorizontaleast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityhorizontaleast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityhorizontalnorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityhorizontalnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityhorizontalsouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityhorizontalsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityhorizontalwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityhorizontalwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityorangegreeneast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityorangegreeneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityorangegreennorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityorangegreennorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityorangegreensouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityorangegreensouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityorangegreenwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityorangegreenwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityquartzeast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityquartzeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityquartznorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityquartznorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityquartzsouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityquartzsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityquartzwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityquartzwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityredgreeneast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityredgreeneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityredgreennorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityredgreennorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityredgreensouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityredgreensouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityredgreenwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityredgreenwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityroofeast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityroofeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityroofnorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityroofnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityroofsouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityroofsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityroofwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityroofwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystone1eastwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystone1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystone1northsouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystone1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystone2eastwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystone2eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystone2northsouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystone2northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystonecornernortheast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystonecornernortheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystonecornernorthwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystonecornernorthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystonecornersoutheast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystonecornersoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystonecornersouthwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystonecornersouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystoneeast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystoneeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystoneendnortheastwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystoneendnortheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystoneendnorthsoutheast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystoneendnorthsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystoneendnorthsouthwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystoneendnorthsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystoneendsoutheastwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystoneendsoutheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystonenorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystonenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystonesouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystonesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densitystonewest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densitystonewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityverticaleast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityverticaleast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityverticalnorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityverticalnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityverticalsouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityverticalsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityverticalwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityverticalwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityyellowredeast",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityyellowredeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityyellowrednorth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityyellowrednorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityyellowredsouth",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityyellowredsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "residentalmedium_densityyellowredwest",
+    "tab": "residentalmedium_density",
+    "template": "residentalmedium_densityyellowredwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinghigh_densityquartzeastwest",
+    "tab": "shopping",
+    "template": "shoppinghigh_densityquartzeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinghigh_densityquartznorthsouth",
+    "tab": "shopping",
+    "template": "shoppinghigh_densityquartznorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitybrickeast",
+    "tab": "shopping",
+    "template": "shoppinglow_densitybrickeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitybricknorth",
+    "tab": "shopping",
+    "template": "shoppinglow_densitybricknorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitybricksouth",
+    "tab": "shopping",
+    "template": "shoppinglow_densitybricksouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitybrickwest",
+    "tab": "shopping",
+    "template": "shoppinglow_densitybrickwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitygreeneast",
+    "tab": "shopping",
+    "template": "shoppinglow_densitygreeneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitygreennorth",
+    "tab": "shopping",
+    "template": "shoppinglow_densitygreennorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitygreensouth",
+    "tab": "shopping",
+    "template": "shoppinglow_densitygreensouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitygreenwest",
+    "tab": "shopping",
+    "template": "shoppinglow_densitygreenwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densityorangeeast",
+    "tab": "shopping",
+    "template": "shoppinglow_densityorangeeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densityorangenorth",
+    "tab": "shopping",
+    "template": "shoppinglow_densityorangenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densityorangesouth",
+    "tab": "shopping",
+    "template": "shoppinglow_densityorangesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densityorangewest",
+    "tab": "shopping",
+    "template": "shoppinglow_densityorangewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitypinkeast",
+    "tab": "shopping",
+    "template": "shoppinglow_densitypinkeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitypinknorth",
+    "tab": "shopping",
+    "template": "shoppinglow_densitypinknorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitypinksouth",
+    "tab": "shopping",
+    "template": "shoppinglow_densitypinksouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppinglow_densitypinkwest",
+    "tab": "shopping",
+    "template": "shoppinglow_densitypinkwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppingmedium_densitymoderneast",
+    "tab": "shopping",
+    "template": "shoppingmedium_densitymoderneast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppingmedium_densitymodernnorth",
+    "tab": "shopping",
+    "template": "shoppingmedium_densitymodernnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppingmedium_densitymodernsouth",
+    "tab": "shopping",
+    "template": "shoppingmedium_densitymodernsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppingmedium_densitymodernwest",
+    "tab": "shopping",
+    "template": "shoppingmedium_densitymodernwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppingmedium_densityquartzeast",
+    "tab": "shopping",
+    "template": "shoppingmedium_densityquartzeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppingmedium_densityquartznorth",
+    "tab": "shopping",
+    "template": "shoppingmedium_densityquartznorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppingmedium_densityquartzsouth",
+    "tab": "shopping",
+    "template": "shoppingmedium_densityquartzsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "shoppingmedium_densityquartzwest",
+    "tab": "shopping",
+    "template": "shoppingmedium_densityquartzwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportairportrunway_eastwestbuilding_north",
+    "tab": "transportpublic",
+    "template": "transportairportrunway_eastwestbuilding_north",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportairportrunway_eastwestbuilding_south",
+    "tab": "transportpublic",
+    "template": "transportairportrunway_eastwestbuilding_south",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportairportrunway_northsouthbuilding_east",
+    "tab": "transportpublic",
+    "template": "transportairportrunway_northsouthbuilding_east",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportairportrunway_northsouthbuilding_west",
+    "tab": "transportpublic",
+    "template": "transportairportrunway_northsouthbuilding_west",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenue1eastwest",
+    "tab": "transportroads",
+    "template": "transportavenue1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenue1northsouth",
+    "tab": "transportroads",
+    "template": "transportavenue1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenue2eastwest",
+    "tab": "transportroads",
+    "template": "transportavenue2eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenue2northsouth",
+    "tab": "transportroads",
+    "template": "transportavenue2northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenueeeast",
+    "tab": "transportroads",
+    "template": "transportavenueeeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenueenorth",
+    "tab": "transportroads",
+    "template": "transportavenueenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenueesouth",
+    "tab": "transportroads",
+    "template": "transportavenueesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenueewest",
+    "tab": "transportroads",
+    "template": "transportavenueewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenuelnortheast",
+    "tab": "transportroads",
+    "template": "transportavenuelnortheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenuelnorthwest",
+    "tab": "transportroads",
+    "template": "transportavenuelnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenuelsoutheast",
+    "tab": "transportroads",
+    "template": "transportavenuelsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenuelsouthwest",
+    "tab": "transportroads",
+    "template": "transportavenuelsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenuetnortheastwest",
+    "tab": "transportroads",
+    "template": "transportavenuetnortheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenuetnorthsoutheast",
+    "tab": "transportroads",
+    "template": "transportavenuetnorthsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenuetnorthsouthwest",
+    "tab": "transportroads",
+    "template": "transportavenuetnorthsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenuetsoutheastwest",
+    "tab": "transportroads",
+    "template": "transportavenuetsoutheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportavenuexnorthsoutheastwest",
+    "tab": "transportroads",
+    "template": "transportavenuexnorthsoutheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenue1eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgeavenue1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenue1northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgeavenue1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenue2northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgeavenue2northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenue2southwest",
+    "tab": "transportroads",
+    "template": "transportbridgeavenue2southwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenue3eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgeavenue3eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenue3northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgeavenue3northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenue4eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgeavenue4eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenue4northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgeavenue4northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenuelnortheast",
+    "tab": "transportroads",
+    "template": "transportbridgeavenuelnortheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenuelnorthwest",
+    "tab": "transportroads",
+    "template": "transportbridgeavenuelnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenuelsoutheast",
+    "tab": "transportroads",
+    "template": "transportbridgeavenuelsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeavenuelsouthwest",
+    "tab": "transportroads",
+    "template": "transportbridgeavenuelsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighway1eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgehighway1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighway1northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgehighway1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighway2eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgehighway2eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighway2northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgehighway2northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighway3eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgehighway3eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighway3northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgehighway3northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighway4eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgehighway4eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighway4northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgehighway4northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighwaylnortheast",
+    "tab": "transportroads",
+    "template": "transportbridgehighwaylnortheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighwaylnorthwest",
+    "tab": "transportroads",
+    "template": "transportbridgehighwaylnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighwaylsoutheast",
+    "tab": "transportroads",
+    "template": "transportbridgehighwaylsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgehighwaylsouthwest",
+    "tab": "transportroads",
+    "template": "transportbridgehighwaylsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeroad1eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgeroad1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeroad1northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgeroad1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeroad2eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgeroad2eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeroad2northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgeroad2northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeroadlnortheast",
+    "tab": "transportroads",
+    "template": "transportbridgeroadlnortheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeroadlnorthwest",
+    "tab": "transportroads",
+    "template": "transportbridgeroadlnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeroadlsoutheast",
+    "tab": "transportroads",
+    "template": "transportbridgeroadlsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgeroadlsouthwest",
+    "tab": "transportroads",
+    "template": "transportbridgeroadlsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgestreet1eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgestreet1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgestreet1northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgestreet1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgestreet2eastwest",
+    "tab": "transportroads",
+    "template": "transportbridgestreet2eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgestreet2northsouth",
+    "tab": "transportroads",
+    "template": "transportbridgestreet2northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgestreetlnortheast",
+    "tab": "transportroads",
+    "template": "transportbridgestreetlnortheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgestreetlnorthwest",
+    "tab": "transportroads",
+    "template": "transportbridgestreetlnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgestreetlsoutheast",
+    "tab": "transportroads",
+    "template": "transportbridgestreetlsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportbridgestreetlsouthwest",
+    "tab": "transportroads",
+    "template": "transportbridgestreetlsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_street1avenue_eaststreet_northwestside",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_street1avenue_eaststreet_northwestside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_street1avenue_eaststreet_southwestside",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_street1avenue_eaststreet_southwestside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_street1avenue_northstreet_southeastside",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_street1avenue_northstreet_southeastside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_street1avenue_northstreet_southwestside",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_street1avenue_northstreet_southwestside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_street1avenue_southstreet_northeastside",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_street1avenue_southstreet_northeastside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_street1avenue_southstreet_northwestside",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_street1avenue_southstreet_northwestside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_street1avenue_weststreet_northeastside",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_street1avenue_weststreet_northeastside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_street1avenue_weststreet_southeastside",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_street1avenue_weststreet_southeastside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streetlavenue_eaststreet_north",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streetlavenue_eaststreet_north",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streetlavenue_eaststreet_south",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streetlavenue_eaststreet_south",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streetlavenue_northstreet_east",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streetlavenue_northstreet_east",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streetlavenue_northstreet_west",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streetlavenue_northstreet_west",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streetlavenue_southstreet_east",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streetlavenue_southstreet_east",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streetlavenue_southstreet_west",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streetlavenue_southstreet_west",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streetlavenue_weststreet_north",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streetlavenue_weststreet_north",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streetlavenue_weststreet_south",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streetlavenue_weststreet_south",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streettavenue_eaststreet_northsouth",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streettavenue_eaststreet_northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streettavenue_eastweststreet_north",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streettavenue_eastweststreet_north",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streettavenue_eastweststreet_south",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streettavenue_eastweststreet_south",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streettavenue_northsouthstreet_east",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streettavenue_northsouthstreet_east",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streettavenue_northsouthstreet_west",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streettavenue_northsouthstreet_west",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streettavenue_northstreet_eastwest",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streettavenue_northstreet_eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streettavenue_southstreet_eastwest",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streettavenue_southstreet_eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streettavenue_weststreet_northsouth",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streettavenue_weststreet_northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streetxavenue_eastweststreet_northsouth",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streetxavenue_eastweststreet_northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectoravenue_streetxavenue_northsouthstreet_eastwest",
+    "tab": "transportroads",
+    "template": "transportconnectoravenue_streetxavenue_northsouthstreet_eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_avenuebridge_eastavenue_west",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_avenuebridge_eastavenue_west",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_avenuebridge_northavenue_south",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_avenuebridge_northavenue_south",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_avenuebridge_southavenue_north",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_avenuebridge_southavenue_north",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_avenuebridge_westavenue_east",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_avenuebridge_westavenue_east",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_roadbridge_eastroad_west",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_roadbridge_eastroad_west",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_roadbridge_northroad_south",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_roadbridge_northroad_south",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_roadbridge_southroad_north",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_roadbridge_southroad_north",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_roadbridge_westroad_east",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_roadbridge_westroad_east",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_streetbridge_eaststreet_west",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_streetbridge_eaststreet_west",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_streetbridge_northstreet_south",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_streetbridge_northstreet_south",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_streetbridge_southstreet_north",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_streetbridge_southstreet_north",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorbridge_streetbridge_weststreet_east",
+    "tab": "transportroads",
+    "template": "transportconnectorbridge_streetbridge_weststreet_east",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighway_avenuehighway_eastavenue_west",
+    "tab": "transportroads",
+    "template": "transportconnectorhighway_avenuehighway_eastavenue_west",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighway_avenuehighway_northavenue_south",
+    "tab": "transportroads",
+    "template": "transportconnectorhighway_avenuehighway_northavenue_south",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighway_avenuehighway_southavenue_north",
+    "tab": "transportroads",
+    "template": "transportconnectorhighway_avenuehighway_southavenue_north",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighway_avenuehighway_westavenue_east",
+    "tab": "transportroads",
+    "template": "transportconnectorhighway_avenuehighway_westavenue_east",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighwayfloor_avenuehighwayfloor_eastavenue_west",
+    "tab": "transportroads",
+    "template": "transportconnectorhighwayfloor_avenuehighwayfloor_eastavenue_west",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighwayfloor_avenuehighwayfloor_northavenue_south",
+    "tab": "transportroads",
+    "template": "transportconnectorhighwayfloor_avenuehighwayfloor_northavenue_south",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighwayfloor_avenuehighwayfloor_southavenue_north",
+    "tab": "transportroads",
+    "template": "transportconnectorhighwayfloor_avenuehighwayfloor_southavenue_north",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighwayfloor_avenuehighwayfloor_westavenuefloor_east",
+    "tab": "transportroads",
+    "template": "transportconnectorhighwayfloor_avenuehighwayfloor_westavenuefloor_east",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighway_highwayfloorhighway_easthighwayfloor_west",
+    "tab": "transportroads",
+    "template": "transportconnectorhighway_highwayfloorhighway_easthighwayfloor_west",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighway_highwayfloorhighway_northhighwayfloor_south",
+    "tab": "transportroads",
+    "template": "transportconnectorhighway_highwayfloorhighway_northhighwayfloor_south",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighway_highwayfloorhighway_southhighwayfloor_north",
+    "tab": "transportroads",
+    "template": "transportconnectorhighway_highwayfloorhighway_southhighwayfloor_north",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportconnectorhighway_highwayfloorhighway_westhighwayfloor_east",
+    "tab": "transportroads",
+    "template": "transportconnectorhighway_highwayfloorhighway_westhighwayfloor_east",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourbigeast",
+    "tab": "transportharbour",
+    "template": "transportharbourbigeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourbignorth",
+    "tab": "transportharbour",
+    "template": "transportharbourbignorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourbigsouth",
+    "tab": "transportharbour",
+    "template": "transportharbourbigsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourbigwest",
+    "tab": "transportharbour",
+    "template": "transportharbourbigwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside1cornernortheast",
+    "tab": "transportharbour",
+    "template": "transportharbourside1cornernortheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside1cornernorthwest",
+    "tab": "transportharbour",
+    "template": "transportharbourside1cornernorthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside1cornersoutheast",
+    "tab": "transportharbour",
+    "template": "transportharbourside1cornersoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside1cornersouthwest",
+    "tab": "transportharbour",
+    "template": "transportharbourside1cornersouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside2cornercraneeast",
+    "tab": "transportharbour",
+    "template": "transportharbourside2cornercraneeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside2cornercranenorth",
+    "tab": "transportharbour",
+    "template": "transportharbourside2cornercranenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside2cornercranesouth",
+    "tab": "transportharbour",
+    "template": "transportharbourside2cornercranesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside2cornercranewest",
+    "tab": "transportharbour",
+    "template": "transportharbourside2cornercranewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside2cornereast",
+    "tab": "transportharbour",
+    "template": "transportharbourside2cornereast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside2cornernorth",
+    "tab": "transportharbour",
+    "template": "transportharbourside2cornernorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside2cornersouth",
+    "tab": "transportharbour",
+    "template": "transportharbourside2cornersouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside2cornerwest",
+    "tab": "transportharbour",
+    "template": "transportharbourside2cornerwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside3cornernortheast_northwest_southeast",
+    "tab": "transportharbour",
+    "template": "transportharbourside3cornernortheast_northwest_southeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside3cornernortheast_northwest_southwest",
+    "tab": "transportharbour",
+    "template": "transportharbourside3cornernortheast_northwest_southwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside3cornernortheast_southeast_southwest",
+    "tab": "transportharbour",
+    "template": "transportharbourside3cornernortheast_southeast_southwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharbourside3cornernorthwest_southeast_southwest",
+    "tab": "transportharbour",
+    "template": "transportharbourside3cornernorthwest_southeast_southwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharboursmalleast",
+    "tab": "transportharbour",
+    "template": "transportharboursmalleast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharboursmallnorth",
+    "tab": "transportharbour",
+    "template": "transportharboursmallnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharboursmallsouth",
+    "tab": "transportharbour",
+    "template": "transportharboursmallsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportharboursmallwest",
+    "tab": "transportharbour",
+    "template": "transportharboursmallwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighway05eastwestnorthside",
+    "tab": "transportroads",
+    "template": "transporthighway05eastwestnorthside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighway05eastwestsouthside",
+    "tab": "transportroads",
+    "template": "transporthighway05eastwestsouthside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighway05northsoutheastside",
+    "tab": "transportroads",
+    "template": "transporthighway05northsoutheastside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighway05northsouthwestside",
+    "tab": "transportroads",
+    "template": "transporthighway05northsouthwestside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighway1eastwest",
+    "tab": "transportroads",
+    "template": "transporthighway1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighway1northsouth",
+    "tab": "transportroads",
+    "template": "transporthighway1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighway2eastwest",
+    "tab": "transportroads",
+    "template": "transporthighway2eastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighway2northsouth",
+    "tab": "transportroads",
+    "template": "transporthighway2northsouth",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaydrivewayeastwesteastside",
+    "tab": "transportroads",
+    "template": "transporthighwaydrivewayeastwesteastside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaydrivewayeastwestwestside",
+    "tab": "transportroads",
+    "template": "transporthighwaydrivewayeastwestwestside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaydrivewayexiteastwesteastside",
+    "tab": "transportroads",
+    "template": "transporthighwaydrivewayexiteastwesteastside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaydrivewayexiteastwestwestside",
+    "tab": "transportroads",
+    "template": "transporthighwaydrivewayexiteastwestwestside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaydrivewayexitnorthsouthnorthside",
+    "tab": "transportroads",
+    "template": "transporthighwaydrivewayexitnorthsouthnorthside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaydrivewayexitnorthsouthsouthside",
+    "tab": "transportroads",
+    "template": "transporthighwaydrivewayexitnorthsouthsouthside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaydrivewaynorthsouthnorthside",
+    "tab": "transportroads",
+    "template": "transporthighwaydrivewaynorthsouthnorthside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaydrivewaynorthsouthsouthside",
+    "tab": "transportroads",
+    "template": "transporthighwaydrivewaynorthsouthsouthside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayexiteastwesteastside",
+    "tab": "transportroads",
+    "template": "transporthighwayexiteastwesteastside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayexiteastwestwestside",
+    "tab": "transportroads",
+    "template": "transporthighwayexiteastwestwestside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayexitnorthsouthnorthside",
+    "tab": "transportroads",
+    "template": "transporthighwayexitnorthsouthnorthside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayexitnorthsouthsouthside",
+    "tab": "transportroads",
+    "template": "transporthighwayexitnorthsouthsouthside",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloor05eastwestnorthside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloor05eastwestnorthside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloor05eastwestsouthside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloor05eastwestsouthside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloor05northsoutheastside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloor05northsoutheastside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloor05northsouthwestside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloor05northsouthwestside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloor1eastwest",
+    "tab": "transportroads",
+    "template": "transporthighwayfloor1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloor1northsouth",
+    "tab": "transportroads",
+    "template": "transporthighwayfloor1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloor2eastwest",
+    "tab": "transportroads",
+    "template": "transporthighwayfloor2eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloor2northsouth",
+    "tab": "transportroads",
+    "template": "transporthighwayfloor2northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloordrivewayeastwesteastside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloordrivewayeastwesteastside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloordrivewayeastwestwestside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloordrivewayeastwestwestside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloordrivewayexiteastwesteastside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloordrivewayexiteastwesteastside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloordrivewayexiteastwestwestside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloordrivewayexiteastwestwestside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloordrivewayexitnorthsouthnorthside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloordrivewayexitnorthsouthnorthside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloordrivewayexitnorthsouthsouthside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloordrivewayexitnorthsouthsouthside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloordrivewaynorthsouthnorthside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloordrivewaynorthsouthnorthside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloordrivewaynorthsouthsouthside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloordrivewaynorthsouthsouthside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloorexiteastwesteast",
+    "tab": "transportroads",
+    "template": "transporthighwayfloorexiteastwesteast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloorexiteastwestwestside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloorexiteastwestwestside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloorexitnorthsouthnorthside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloorexitnorthsouthnorthside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloorexitnorthsouthsouthside",
+    "tab": "transportroads",
+    "template": "transporthighwayfloorexitnorthsouthsouthside",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloorlnortheast",
+    "tab": "transportroads",
+    "template": "transporthighwayfloorlnortheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloorlnorthwest",
+    "tab": "transportroads",
+    "template": "transporthighwayfloorlnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloorlsoutheast",
+    "tab": "transportroads",
+    "template": "transporthighwayfloorlsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloorlsouthwest",
+    "tab": "transportroads",
+    "template": "transporthighwayfloorlsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloortnortheastwest",
+    "tab": "transportroads",
+    "template": "transporthighwayfloortnortheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloortnorthsoutheast",
+    "tab": "transportroads",
+    "template": "transporthighwayfloortnorthsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloortnorthsouthwest",
+    "tab": "transportroads",
+    "template": "transporthighwayfloortnorthsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloortsoutheastwest",
+    "tab": "transportroads",
+    "template": "transporthighwayfloortsoutheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayfloorxnortheastsouthwest",
+    "tab": "transportroads",
+    "template": "transporthighwayfloorxnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaylnortheast",
+    "tab": "transportroads",
+    "template": "transporthighwaylnortheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaylnorthwest",
+    "tab": "transportroads",
+    "template": "transporthighwaylnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaylsoutheast",
+    "tab": "transportroads",
+    "template": "transporthighwaylsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaylsouthwest",
+    "tab": "transportroads",
+    "template": "transporthighwaylsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaytnortheastwest",
+    "tab": "transportroads",
+    "template": "transporthighwaytnortheastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaytnorthsoutheast",
+    "tab": "transportroads",
+    "template": "transporthighwaytnorthsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaytnorthsouthwest",
+    "tab": "transportroads",
+    "template": "transporthighwaytnorthsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwaytsoutheastwest",
+    "tab": "transportroads",
+    "template": "transporthighwaytsoutheastwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transporthighwayxnortheastsouthwest",
+    "tab": "transportroads",
+    "template": "transporthighwayxnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "transportpublicconnectorhightram_tramhightram_easttram_west",
+    "tab": "transportpublic",
+    "template": "transportpublicconnectorhightram_tramhightram_easttram_west",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublicconnectorhightram_tramhightram_northtram_south",
+    "tab": "transportpublic",
+    "template": "transportpublicconnectorhightram_tramhightram_northtram_south",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublicconnectorhightram_tramhightram_southtram_north",
+    "tab": "transportpublic",
+    "template": "transportpublicconnectorhightram_tramhightram_southtram_north",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublicconnectorhightram_tramhightram_westtram_east",
+    "tab": "transportpublic",
+    "template": "transportpublicconnectorhightram_tramhightram_westtram_east",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightram1eastwest",
+    "tab": "transportpublic",
+    "template": "transportpublichightram1eastwest",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightram1northsouth",
+    "tab": "transportpublic",
+    "template": "transportpublichightram1northsouth",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightrameeast",
+    "tab": "transportpublic",
+    "template": "transportpublichightrameeast",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightramenorth",
+    "tab": "transportpublic",
+    "template": "transportpublichightramenorth",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightramesouth",
+    "tab": "transportpublic",
+    "template": "transportpublichightramesouth",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightramewest",
+    "tab": "transportpublic",
+    "template": "transportpublichightramewest",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightramlnortheast",
+    "tab": "transportpublic",
+    "template": "transportpublichightramlnortheast",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightramlnorthwest",
+    "tab": "transportpublic",
+    "template": "transportpublichightramlnorthwest",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightramlsoutheast",
+    "tab": "transportpublic",
+    "template": "transportpublichightramlsoutheast",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightramlsouthwest",
+    "tab": "transportpublic",
+    "template": "transportpublichightramlsouthwest",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightramstationeastwest",
+    "tab": "transportpublic",
+    "template": "transportpublichightramstationeastwest",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightramstationnorthsouth",
+    "tab": "transportpublic",
+    "template": "transportpublichightramstationnorthsouth",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublichightramxnortheastsouthwest",
+    "tab": "transportpublic",
+    "template": "transportpublichightramxnortheastsouthwest",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram1eastwest",
+    "tab": "transportpublic",
+    "template": "transportpublictram1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram1northsouth",
+    "tab": "transportpublic",
+    "template": "transportpublictram1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictrameeast",
+    "tab": "transportpublic",
+    "template": "transportpublictrameeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictramenorth",
+    "tab": "transportpublic",
+    "template": "transportpublictramenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictramesouth",
+    "tab": "transportpublic",
+    "template": "transportpublictramesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictramewest",
+    "tab": "transportpublic",
+    "template": "transportpublictramewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictramlnortheast",
+    "tab": "transportpublic",
+    "template": "transportpublictramlnortheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictramlnorthwest",
+    "tab": "transportpublic",
+    "template": "transportpublictramlnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictramlsoutheast",
+    "tab": "transportpublic",
+    "template": "transportpublictramlsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictramlsouthwest",
+    "tab": "transportpublic",
+    "template": "transportpublictramlsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram_on_road1eastwest",
+    "tab": "transportpublic",
+    "template": "transportpublictram_on_road1eastwest",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram_on_road1northsouth",
+    "tab": "transportpublic",
+    "template": "transportpublictram_on_road1northsouth",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram_on_roadeeast",
+    "tab": "transportpublic",
+    "template": "transportpublictram_on_roadeeast",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram_on_roadenorth",
+    "tab": "transportpublic",
+    "template": "transportpublictram_on_roadenorth",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram_on_roadesouth",
+    "tab": "transportpublic",
+    "template": "transportpublictram_on_roadesouth",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram_on_roadewest",
+    "tab": "transportpublic",
+    "template": "transportpublictram_on_roadewest",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram_on_roadlnortheast",
+    "tab": "transportpublic",
+    "template": "transportpublictram_on_roadlnortheast",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram_on_roadlnorthwest",
+    "tab": "transportpublic",
+    "template": "transportpublictram_on_roadlnorthwest",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram_on_roadlsoutheast",
+    "tab": "transportpublic",
+    "template": "transportpublictram_on_roadlsoutheast",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictram_on_roadlsouthwest",
+    "tab": "transportpublic",
+    "template": "transportpublictram_on_roadlsouthwest",
+    "air": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictramstationeastwest",
+    "tab": "transportpublic",
+    "template": "transportpublictramstationeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictramstationnorthsouth",
+    "tab": "transportpublic",
+    "template": "transportpublictramstationnorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportpublictramxnortheastsouthwest",
+    "tab": "transportpublic",
+    "template": "transportpublictramxnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroad1eastwest",
+    "tab": "transportroads",
+    "template": "transportroad1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroad1northsouth",
+    "tab": "transportroads",
+    "template": "transportroad1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadeeast",
+    "tab": "transportroads",
+    "template": "transportroadeeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadenorth",
+    "tab": "transportroads",
+    "template": "transportroadenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadesouth",
+    "tab": "transportroads",
+    "template": "transportroadesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadewest",
+    "tab": "transportroads",
+    "template": "transportroadewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadlnortheast",
+    "tab": "transportroads",
+    "template": "transportroadlnortheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadlnorthwest",
+    "tab": "transportroads",
+    "template": "transportroadlnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadlsoutheast",
+    "tab": "transportroads",
+    "template": "transportroadlsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadlsouthwest",
+    "tab": "transportroads",
+    "template": "transportroadlsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadtnortheastwest",
+    "tab": "transportroads",
+    "template": "transportroadtnortheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadtnorthsoutheast",
+    "tab": "transportroads",
+    "template": "transportroadtnorthsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadtnorthsouthwest",
+    "tab": "transportroads",
+    "template": "transportroadtnorthsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadtsoutheastwest",
+    "tab": "transportroads",
+    "template": "transportroadtsoutheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportroadxnortheastsouthwest",
+    "tab": "transportroads",
+    "template": "transportroadxnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreet1eastwest",
+    "tab": "transportroads",
+    "template": "transportstreet1eastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreet1northsouth",
+    "tab": "transportroads",
+    "template": "transportstreet1northsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreeteeast",
+    "tab": "transportroads",
+    "template": "transportstreeteeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreetenorth",
+    "tab": "transportroads",
+    "template": "transportstreetenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreetesouth",
+    "tab": "transportroads",
+    "template": "transportstreetesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreetewest",
+    "tab": "transportroads",
+    "template": "transportstreetewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreetlnortheast",
+    "tab": "transportroads",
+    "template": "transportstreetlnortheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreetlnorthwest",
+    "tab": "transportroads",
+    "template": "transportstreetlnorthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreetlsoutheast",
+    "tab": "transportroads",
+    "template": "transportstreetlsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreetlsouthwest",
+    "tab": "transportroads",
+    "template": "transportstreetlsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreetroundaboutnortheastsouthwest",
+    "tab": "transportroads",
+    "template": "transportstreetroundaboutnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreettnortheastwest",
+    "tab": "transportroads",
+    "template": "transportstreettnortheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreettnorthsoutheast",
+    "tab": "transportroads",
+    "template": "transportstreettnorthsoutheast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreettnorthsouthwest",
+    "tab": "transportroads",
+    "template": "transportstreettnorthsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreettsoutheastwest",
+    "tab": "transportroads",
+    "template": "transportstreettsoutheastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportstreetxnortheastsouthwest",
+    "tab": "transportroads",
+    "template": "transportstreetxnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "transportwater1cornernortheast",
+    "tab": "transportwater",
+    "template": "transportwater1cornernortheast",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater1cornernorthwest",
+    "tab": "transportwater",
+    "template": "transportwater1cornernorthwest",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater1cornersoutheast",
+    "tab": "transportwater",
+    "template": "transportwater1cornersoutheast",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater1cornersouthwest",
+    "tab": "transportwater",
+    "template": "transportwater1cornersouthwest",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater2cornereast",
+    "tab": "transportwater",
+    "template": "transportwater2cornereast",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater2cornernorth",
+    "tab": "transportwater",
+    "template": "transportwater2cornernorth",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater2cornersouth",
+    "tab": "transportwater",
+    "template": "transportwater2cornersouth",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater2cornerwest",
+    "tab": "transportwater",
+    "template": "transportwater2cornerwest",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater3cornernortheast_northwest_southeast",
+    "tab": "transportwater",
+    "template": "transportwater3cornernortheast_northwest_southeast",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater3cornernortheast_northwest_southwest",
+    "tab": "transportwater",
+    "template": "transportwater3cornernortheast_northwest_southwest",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater3cornersoutheast_southwest_northeast",
+    "tab": "transportwater",
+    "template": "transportwater3cornersoutheast_southwest_northeast",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater3cornersoutheast_southwest_northwest",
+    "tab": "transportwater",
+    "template": "transportwater3cornersoutheast_southwest_northwest",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "transportwater4cornernorthsoutheastwest",
+    "tab": "transportwater",
+    "template": "transportwater4cornernorthsoutheastwest",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_nucleareast",
+    "tab": "utility",
+    "template": "utilitypower_nucleareast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_nuclearnorth",
+    "tab": "utility",
+    "template": "utilitypower_nuclearnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_nuclearsouth",
+    "tab": "utility",
+    "template": "utilitypower_nuclearsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_nuclearwest",
+    "tab": "utility",
+    "template": "utilitypower_nuclearwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_oilcoaleast",
+    "tab": "utility",
+    "template": "utilitypower_oilcoaleast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_oilcoalnorth",
+    "tab": "utility",
+    "template": "utilitypower_oilcoalnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_oilcoalsouth",
+    "tab": "utility",
+    "template": "utilitypower_oilcoalsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_oilcoalwest",
+    "tab": "utility",
+    "template": "utilitypower_oilcoalwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_sunnortheastsouthwest",
+    "tab": "utility",
+    "template": "utilitypower_sunnortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_windeast",
+    "tab": "utility",
+    "template": "utilitypower_windeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_windnorth",
+    "tab": "utility",
+    "template": "utilitypower_windnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_windsouth",
+    "tab": "utility",
+    "template": "utilitypower_windsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypower_windwest",
+    "tab": "utility",
+    "template": "utilitypower_windwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypumpjackeastwest",
+    "tab": "utility",
+    "template": "utilitypumpjackeastwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitypumpjacknorthsouth",
+    "tab": "utility",
+    "template": "utilitypumpjacknorthsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_burningeast",
+    "tab": "utility",
+    "template": "utilityscrap_burningeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_burningnorth",
+    "tab": "utility",
+    "template": "utilityscrap_burningnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_burningsouth",
+    "tab": "utility",
+    "template": "utilityscrap_burningsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_burningwest",
+    "tab": "utility",
+    "template": "utilityscrap_burningwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_heapeast",
+    "tab": "utility",
+    "template": "utilityscrap_heapeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_heapnorth",
+    "tab": "utility",
+    "template": "utilityscrap_heapnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_heapsouth",
+    "tab": "utility",
+    "template": "utilityscrap_heapsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_heapwest",
+    "tab": "utility",
+    "template": "utilityscrap_heapwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_recycleeast",
+    "tab": "utility",
+    "template": "utilityscrap_recycleeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_recyclenorth",
+    "tab": "utility",
+    "template": "utilityscrap_recyclenorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_recyclesouth",
+    "tab": "utility",
+    "template": "utilityscrap_recyclesouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilityscrap_recyclewest",
+    "tab": "utility",
+    "template": "utilityscrap_recyclewest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitywater_pumpeast",
+    "tab": "utility",
+    "template": "utilitywater_pumpeast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitywater_pumpnorth",
+    "tab": "utility",
+    "template": "utilitywater_pumpnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitywater_pumpsouth",
+    "tab": "utility",
+    "template": "utilitywater_pumpsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitywater_pumpwest",
+    "tab": "utility",
+    "template": "utilitywater_pumpwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitywater_towernortheastsouthwest",
+    "tab": "utility",
+    "template": "utilitywater_towernortheastsouthwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitywater_treatmenteast",
+    "tab": "utility",
+    "template": "utilitywater_treatmenteast",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitywater_treatmentnorth",
+    "tab": "utility",
+    "template": "utilitywater_treatmentnorth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitywater_treatmentsouth",
+    "tab": "utility",
+    "template": "utilitywater_treatmentsouth",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "utilitywater_treatmentwest",
+    "tab": "utility",
+    "template": "utilitywater_treatmentwest",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "blockairballoon",
+    "tab": "structures",
+    "template": "blockairballoon",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "blockairplane",
+    "tab": "structures",
+    "template": "blockairplane",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "blockarena1",
+    "tab": "structures",
+    "template": "blockarena1",
+    "air": true,
+    "offset": [
+      10,
+      -1,
+      10
+    ]
+  },
+  {
+    "id": "blockarena2",
+    "tab": "structures",
+    "template": "blockarena2",
+    "air": true,
+    "offset": [
+      10,
+      -1,
+      10
+    ]
+  },
+  {
+    "id": "blockbigpyramid",
+    "tab": "other",
+    "template": "blockbigpyramid",
+    "air": true,
+    "offset": [
+      48,
+      -1,
+      24
+    ]
+  },
+  {
+    "id": "blockboat",
+    "tab": "structures",
+    "template": "blockboat",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blockbunker",
+    "tab": "structures",
+    "template": "blockbunker",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "blockcastletower",
+    "tab": "structures",
+    "template": "blockcastletower",
+    "air": true,
+    "offset": [
+      19,
+      -1,
+      27
+    ]
+  },
+  {
+    "id": "blockcosyhouse",
+    "tab": "structures",
+    "template": "blockcosyhouse",
+    "air": true,
+    "offset": [
+      11,
+      -1,
+      6
+    ]
+  },
+  {
+    "id": "blockdungeon",
+    "tab": "structures",
+    "template": "blockdungeon",
+    "air": true,
+    "offset": [
+      3,
+      -1,
+      1
+    ]
+  },
+  {
+    "id": "blockenchantmentroom",
+    "tab": "structures",
+    "template": "blockenchantmentroom",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blockfarm2",
+    "tab": "structures",
+    "template": "blockfarm2",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "blockfarm3",
+    "tab": "structures",
+    "template": "blockfarm3",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "blockfarm4",
+    "tab": "structures",
+    "template": "blockfarm4",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "blockfarm",
+    "tab": "structures",
+    "template": "blockfarm",
+    "air": true,
+    "offset": [
+      0,
+      -3,
+      0
+    ]
+  },
+  {
+    "id": "blockgianttree",
+    "tab": "structures",
+    "template": "blockgianttree",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "blockhountedhouse",
+    "tab": "structures",
+    "template": "blockhountedhouse",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      19
+    ]
+  },
+  {
+    "id": "blockhouse",
+    "tab": "structures",
+    "template": "blockhouse",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "blockhousetrap1",
+    "tab": "structures",
+    "template": "blockhousetrap1",
+    "air": true,
+    "offset": [
+      0,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "blockhousetrap2",
+    "tab": "structures",
+    "template": "blockhousetrap2",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blocklighthouse",
+    "tab": "structures",
+    "template": "blocklighthouse",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "blockmegahouse2",
+    "tab": "structures",
+    "template": "blockmegahouse2",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blockmegahouse",
+    "tab": "structures",
+    "template": "blockmegahouse",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blockmegatower",
+    "tab": "structures",
+    "template": "blockmegatower",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blockplane",
+    "tab": "structures",
+    "template": "blockplane",
+    "air": true,
+    "offset": [
+      26,
+      15,
+      19
+    ]
+  },
+  {
+    "id": "blockprison2",
+    "tab": "structures",
+    "template": "blockprison2",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blockprison",
+    "tab": "structures",
+    "template": "blockprison",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blockpyramid",
+    "tab": "structures",
+    "template": "blockpyramid",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "blockrollercoaster2",
+    "tab": "structures",
+    "template": "blockrollercoaster2",
+    "air": true,
+    "offset": [
+      36,
+      0,
+      39
+    ]
+  },
+  {
+    "id": "blockrollercoaster",
+    "tab": "structures",
+    "template": "blockrollercoaster",
+    "air": true,
+    "offset": [
+      17,
+      -1,
+      16
+    ]
+  },
+  {
+    "id": "blockskyscraper",
+    "tab": "structures",
+    "template": "blockskyscraper",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blockstadium",
+    "tab": "other",
+    "template": "blockstadium",
+    "air": true,
+    "offset": [
+      107,
+      -1,
+      73
+    ]
+  },
+  {
+    "id": "blockstorehouse",
+    "tab": "structures",
+    "template": "blockstorehouse",
+    "air": true,
+    "offset": [
+      7,
+      0,
+      9
+    ]
+  },
+  {
+    "id": "blocktorch2",
+    "tab": "structures",
+    "template": "blocktorch2",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blocktower",
+    "tab": "structures",
+    "template": "blocktower",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "blockwaterslide",
+    "tab": "structures",
+    "template": "blockwaterslide",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "remover16",
+    "tab": "remover",
+    "remove": [
+      16,
+      256,
+      16
+    ]
+  },
+  {
+    "id": "remover32",
+    "tab": "remover",
+    "remove": [
+      32,
+      256,
+      32
+    ]
+  },
+  {
+    "id": "remover64",
+    "tab": "remover",
+    "remove": [
+      64,
+      256,
+      64
+    ]
+  },
+  {
+    "id": "remover8",
+    "tab": "remover",
+    "remove": [
+      16,
+      1,
+      16
+    ]
+  },
+  {
+    "id": "removerlast",
+    "tab": "remover"
+  },
+  {
+    "id": "otherbrickhouse",
+    "tab": "other",
+    "template": "otherbrickhouse",
+    "air": true,
+    "offset": [
+      17,
+      -1,
+      -3
+    ]
+  },
+  {
+    "id": "othergrandhouse",
+    "tab": "structures",
+    "template": "othergrandhouse",
+    "air": true,
+    "offset": [
+      31,
+      -1,
+      6
+    ]
+  },
+  {
+    "id": "otherstable",
+    "tab": "other",
+    "template": "otherstable",
+    "air": false,
+    "offset": [
+      17,
+      -1,
+      25
+    ]
+  },
+  {
+    "id": "othersurvivorhouse2",
+    "tab": "other",
+    "template": "othersurvivorhouse2",
+    "air": true,
+    "offset": [
+      17,
+      -1,
+      4
+    ]
+  },
+  {
+    "id": "othersurvivorhouse3",
+    "tab": "other",
+    "template": "othersurvivorhouse3",
+    "air": false,
+    "offset": [
+      -1,
+      -2,
+      3
+    ]
+  },
+  {
+    "id": "othersurvivorhouse4",
+    "tab": "other",
+    "template": "othersurvivorhouse4",
+    "air": true,
+    "offset": [
+      4,
+      -1,
+      18
+    ]
+  },
+  {
+    "id": "othersurvivorhouse5",
+    "tab": "other",
+    "template": "othersurvivorhouse5",
+    "air": false,
+    "offset": [
+      6,
+      -3,
+      26
+    ]
+  },
+  {
+    "id": "othersurvivorhouse6",
+    "tab": "structures",
+    "template": "othersurvivorhouse6",
+    "air": false,
+    "offset": [
+      14,
+      -1,
+      7
+    ]
+  },
+  {
+    "id": "othersurvivorhouse7",
+    "tab": "structures",
+    "template": "othersurvivorhouse7",
+    "air": false,
+    "offset": [
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "id": "othersurvivorhouse8",
+    "tab": "other",
+    "template": "othersurvivorhouse8",
+    "air": true,
+    "offset": [
+      12,
+      -1,
+      17
+    ]
+  },
+  {
+    "id": "othersurvivorhouse",
+    "tab": "other",
+    "template": "othersurvivorhouse",
+    "air": true,
+    "offset": [
+      6,
+      -1,
+      18
+    ]
+  },
+  {
+    "id": "othertemple",
+    "tab": "other",
+    "template": "othertemple",
+    "air": true,
+    "offset": [
+      19,
+      -1,
+      20
+    ]
+  },
+  {
+    "id": "survivalsmallbuilding",
+    "tab": "structures",
+    "template": "survivalsmallbuilding",
+    "air": true,
+    "offset": [
+      32,
+      -1,
+      5
+    ]
+  },
+  {
+    "id": "survivalwoodenhouse",
+    "tab": "structures",
+    "template": "survivalwoodenhouse",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      10
+    ]
+  },
+  {
+    "id": "woodenhouse",
+    "tab": "structures",
+    "template": "woodenhouse",
+    "air": true,
+    "offset": [
+      13,
+      -1,
+      5
+    ]
+  },
+  {
+    "id": "blockcheckerboard",
+    "tab": "other"
+  },
+  {
+    "id": "blockbigworld",
+    "tab": "other"
+  },
+  {
+    "id": "randomairballoon2",
+    "tab": "structures",
+    "template": "randomairballoon2",
+    "air": true,
+    "offset": [
+      0,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "randomentrance",
+    "tab": "other",
+    "template": "randomentrance",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "randomflyingship",
+    "tab": "structures",
+    "template": "randomflyingship",
+    "air": true,
+    "offset": [
+      0,
+      15,
+      0
+    ]
+  },
+  {
+    "id": "randomgreentent",
+    "tab": "structures",
+    "template": "randomgreentent",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "randomgreytent",
+    "tab": "structures",
+    "template": "randomgreytent",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "randomlighthouse",
+    "tab": "structures",
+    "template": "randomlighthouse",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "randomminertent",
+    "tab": "other",
+    "template": "randomminertent",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "randomnetherentrancesurvival",
+    "tab": "other",
+    "template": "randomnetherentrancesurvival",
+    "air": false,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "randomrandombrickhouse",
+    "tab": "other",
+    "template": "randomrandombrickhouse",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "randomsurvivalhouse1",
+    "tab": "other",
+    "template": "randomsurvivalhouse1",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "randomsurvivalhousesandstone",
+    "tab": "other",
+    "template": "randomsurvivalhousesandstone",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "randomtentcamp",
+    "tab": "structures",
+    "template": "randomtentcamp",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "randomwoodenhouse",
+    "tab": "other",
+    "template": "randomwoodenhouse",
+    "air": true,
+    "offset": [
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "blockcloud",
+    "tab": "other"
+  },
+  {
+    "id": "randombuildingcomplex",
+    "tab": "other",
+    "template": "randombuildingcomplex",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "randomimmense_buildingcomplex",
+    "tab": "other",
+    "template": "randomimmense_buildingcomplex",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "randomimmense_greenroof",
+    "tab": "other",
+    "template": "randomimmense_greenroof",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "randomimmense_white_house",
+    "tab": "other",
+    "template": "randomimmense_white_house",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "randomimmense_workingbuilding",
+    "tab": "other",
+    "template": "randomimmense_workingbuilding",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "randomlittlepalace",
+    "tab": "other",
+    "template": "randomlittlepalace",
+    "air": true,
+    "offset": [
+      14,
+      -1,
+      19
+    ]
+  },
+  {
+    "id": "randomlittlewoodencabin",
+    "tab": "structures",
+    "template": "randomlittlewoodencabin",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "randomsandstonebuilding",
+    "tab": "other",
+    "template": "randomsandstonebuilding",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "randomsandstonechurch",
+    "tab": "other",
+    "template": "randomsandstonechurch",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "randomsandstonewithfarm",
+    "tab": "other",
+    "template": "randomsandstonewithfarm",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "randomsimplesandstone",
+    "tab": "other",
+    "template": "randomsimplesandstone",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "randomspawnhouseprod",
+    "tab": "other",
+    "template": "randomspawnhouseprod",
+    "air": true,
+    "offset": [
+      8,
+      -2,
+      1
+    ]
+  },
+  {
+    "id": "randomwoodenstonebrickhouse",
+    "tab": "structures",
+    "template": "randomwoodenstonebrickhouse",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "live_power_windmill_east",
+    "tab": "livestructures",
+    "template": "live_power_windmill_east",
+    "air": true,
+    "slides": 3,
+    "delay": 750,
+    "shift": [
+      6,
+      -16,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "liveairballoon",
+    "tab": "livestructures",
+    "template": "liveairballoon",
+    "air": true,
+    "slides": 1,
+    "delay": 500,
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "liveairplane",
+    "tab": "livestructures",
+    "template": "liveairplane",
+    "air": true,
+    "slides": 1,
+    "delay": 300,
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "liveboat",
+    "tab": "livestructures",
+    "template": "liveboat",
+    "air": true,
+    "slides": 4,
+    "delay": 400,
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      0,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "liveflyingship2",
+    "tab": "livestructures",
+    "template": "liveflyingship2",
+    "air": true,
+    "slides": 3,
+    "delay": 300,
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      22,
+      -8,
+      16
+    ]
+  },
+  {
+    "id": "liveflyingship",
+    "tab": "livestructures",
+    "template": "liveflyingship1",
+    "air": true,
+    "slides": 3,
+    "delay": 300,
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      15,
+      -10,
+      24
+    ]
+  },
+  {
+    "id": "liveplane",
+    "tab": "livestructures",
+    "template": "liveplane",
+    "air": true,
+    "slides": 1,
+    "delay": 100,
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      26,
+      0,
+      19
+    ]
+  },
+  {
+    "id": "live_helicopter",
+    "tab": "livestructures",
+    "template": "live_helicopter",
+    "air": true,
+    "slides": 4,
+    "delay": 200,
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "live_fair_freefall",
+    "tab": "livestructures",
+    "template": "live_fair_freefall",
+    "air": true,
+    "slides": 21,
+    "delay": 200,
+    "shift": [
+      4,
+      0,
+      4
+    ],
+    "loop": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "live_mill",
+    "tab": "livestructures",
+    "template": "live_mill",
+    "air": true,
+    "slides": 6,
+    "delay": 750,
+    "shift": [
+      14,
+      -13,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      15,
+      -1,
+      15
+    ]
+  },
+  {
+    "id": "live_cinema",
+    "tab": "livestructures",
+    "template": "live_cinema",
+    "air": true,
+    "slides": 43,
+    "delay": 300,
+    "shift": [
+      3,
+      -3,
+      10
+    ],
+    "loop": false,
+    "offset": [
+      49,
+      -1,
+      25
+    ]
+  },
+  {
+    "id": "live_flying_helicopter",
+    "tab": "livestructures",
+    "template": "live_flying_helicopter",
+    "air": true,
+    "slides": 4,
+    "delay": 200,
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "live_bus",
+    "tab": "livestructures",
+    "template": "live_bus",
+    "air": true,
+    "slides": 1,
+    "delay": 400,
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "live_bus2",
+    "tab": "livestructures",
+    "template": "live_bus2",
+    "air": true,
+    "slides": 1,
+    "delay": 400,
+    "shift": [
+      0,
+      0,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "blockferriswheel",
+    "tab": "livestructures",
+    "template": "live_ferriswheel",
+    "air": true,
+    "slides": 3,
+    "delay": 500,
+    "shift": [
+      4,
+      -2,
+      0
+    ],
+    "loop": false,
+    "offset": [
+      1,
+      -1,
+      36
+    ]
+  },
+  {
+    "id": "christmashouse",
+    "tab": "other",
+    "template": "christmashouse",
+    "air": true,
+    "offset": [
+      3,
+      -1,
+      9
+    ]
+  },
+  {
+    "id": "christmashouse2",
+    "tab": "other",
+    "template": "christmashouse2",
+    "air": true,
+    "offset": [
+      12,
+      -1,
+      7
+    ]
+  },
+  {
+    "id": "christmashouse3",
+    "tab": "other",
+    "template": "christmashouse3",
+    "air": true,
+    "offset": [
+      9,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "christmassleigh",
+    "tab": "other",
+    "template": "christmassleigh",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "christmassleigh2",
+    "tab": "other",
+    "template": "christmassleigh2",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "christmassnowman",
+    "tab": "other",
+    "template": "christmassnowman",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "christmastree",
+    "tab": "other",
+    "template": "christmastree",
+    "air": true,
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "christmasmarket",
+    "tab": "other",
+    "template": "christmasmarket",
+    "air": true,
+    "offset": [
+      9,
+      -2,
+      10
+    ]
+  },
+  {
+    "id": "live_watermill",
+    "tab": "livestructures",
+    "template": "live_watermill",
+    "air": true,
+    "slides": 3,
+    "delay": 750,
+    "shift": [
+      2,
+      -2,
+      3
+    ],
+    "loop": false,
+    "offset": [
+      14,
+      -3,
+      9
+    ]
+  }
+]

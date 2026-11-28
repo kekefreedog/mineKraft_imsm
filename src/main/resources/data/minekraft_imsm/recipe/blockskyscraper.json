@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "&&&",
+    "&%&",
+    "&&&"
+  ],
+  "key": {
+    "&": {
+      "item": "minecraft:glass"
+    },
+    "%": [
+      {
+        "item": "minecraft:andesite"
+      },
+      {
+        "item": "minecraft:diorite"
+      },
+      {
+        "item": "minecraft:granite"
+      },
+      {
+        "item": "minecraft:polished_andesite"
+      },
+      {
+        "item": "minecraft:polished_diorite"
+      },
+      {
+        "item": "minecraft:polished_granite"
+      },
+      {
+        "item": "minecraft:stone"
+      }
+    ]
+  },
+  "result": {
+    "id": "minekraft_imsm:blockskyscraper",
+    "count": 1
+  }
+}

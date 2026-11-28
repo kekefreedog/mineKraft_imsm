@@ -1,0 +1,23 @@
+{
+  "structures": "blockmegahouse",
+  "decoration": "decorationparksouth",
+  "food": "foodfarmsouth",
+  "industryhigh_density": "industryhigh_densityblueeast",
+  "industrymedium_density": "industrymedium_densitybrickwest",
+  "industrylow_density": "industrylow_densitygreennorth",
+  "office": "officehigh_densitybrickeastwest",
+  "public": "publicfireservicebigeast",
+  "residentalenormous_density": "residentalenormous_densityblocknortheastsouthwest",
+  "residentalhigh_density": "residentalhigh_densitybrickeastwest",
+  "residentalmedium_density": "residentalmedium_densityorangegreeneast",
+  "residentallow_density": "residentallow_densitygreeneast2",
+  "shopping": "shoppingmedium_densityquartzeast",
+  "transportharbour": "transportharbourside2cornerwest",
+  "transportpublic": "transportpublichightramlsouthwest",
+  "transportroads": "transportroadtnorthsouthwest",
+  "transportwater": "transportwater2cornerwest",
+  "utility": "utilitypower_nucleareast",
+  "remover": "removerlast",
+  "other": "blockstadium",
+  "livestructures": "live_power_windmill_east"
+}

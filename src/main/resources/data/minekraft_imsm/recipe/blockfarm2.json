@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "&&&"
+  ],
+  "key": {
+    "*": {
+      "item": "minecraft:sugar_cane"
+    },
+    "&": [
+      {
+        "item": "minecraft:coarse_dirt"
+      },
+      {
+        "item": "minecraft:dirt"
+      },
+      {
+        "item": "minecraft:podzol"
+      }
+    ]
+  },
+  "result": {
+    "id": "minekraft_imsm:blockfarm2",
+    "count": 1
+  }
+}

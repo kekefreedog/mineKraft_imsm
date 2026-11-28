@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "*&*",
+    "***"
+  ],
+  "key": {
+    "&": {
+      "item": "minekraft_imsm:blockhouse"
+    },
+    "*": {
+      "item": "minecraft:cactus"
+    }
+  },
+  "result": {
+    "id": "minekraft_imsm:blockhousetrap2",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "&&&"
+  ],
+  "key": {
+    "*": {
+      "item": "minecraft:wheat_seeds"
+    },
+    "&": [
+      {
+        "item": "minecraft:coarse_dirt"
+      },
+      {
+        "item": "minecraft:dirt"
+      },
+      {
+        "item": "minecraft:podzol"
+      }
+    ]
+  },
+  "result": {
+    "id": "minekraft_imsm:blockfarm",
+    "count": 1
+  }
+}

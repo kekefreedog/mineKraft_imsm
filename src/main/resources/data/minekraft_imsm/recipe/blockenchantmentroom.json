@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "***",
+    "*&*",
+    "***"
+  ],
+  "key": {
+    "&": {
+      "item": "minecraft:enchanting_table"
+    },
+    "*": {
+      "item": "minecraft:bookshelf"
+    }
+  },
+  "result": {
+    "id": "minekraft_imsm:blockenchantmentroom",
+    "count": 1
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EFE"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:dark_oak_fence"
+    },
+    "B": {
+      "item": "minecraft:minecart"
+    },
+    "C": [
+      {
+        "item": "minecraft:acacia_planks"
+      },
+      {
+        "item": "minecraft:birch_planks"
+      },
+      {
+        "item": "minecraft:dark_oak_planks"
+      },
+      {
+        "item": "minecraft:jungle_planks"
+      },
+      {
+        "item": "minecraft:oak_planks"
+      },
+      {
+        "item": "minecraft:spruce_planks"
+      }
+    ],
+    "D": {
+      "item": "minecraft:powered_rail"
+    },
+    "E": {
+      "item": "minecraft:redstone_torch"
+    },
+    "F": [
+      {
+        "item": "minecraft:brick_slab"
+      },
+      {
+        "item": "minecraft:cobblestone_slab"
+      },
+      {
+        "item": "minecraft:nether_brick_slab"
+      },
+      {
+        "item": "minecraft:petrified_oak_slab"
+      },
+      {
+        "item": "minecraft:quartz_slab"
+      },
+      {
+        "item": "minecraft:sandstone_slab"
+      },
+      {
+        "item": "minecraft:smooth_stone_slab"
+      },
+      {
+        "item": "minecraft:stone_brick_slab"
+      }
+    ]
+  },
+  "result": {
+    "id": "minekraft_imsm:blockrollercoaster2",
+    "count": 1
+  }
+}

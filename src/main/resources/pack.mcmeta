@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Blocks for migrated Minecraft worlds",
+    "pack_format": 48,
+    "supported_formats": [34, 48]
+  }
+}

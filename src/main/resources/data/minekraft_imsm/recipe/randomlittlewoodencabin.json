@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "ACA",
+    "ABA"
+  ],
+  "key": {
+    "A": [
+      {
+        "item": "minecraft:birch_log"
+      },
+      {
+        "item": "minecraft:birch_wood"
+      },
+      {
+        "item": "minecraft:jungle_log"
+      },
+      {
+        "item": "minecraft:jungle_wood"
+      },
+      {
+        "item": "minecraft:oak_log"
+      },
+      {
+        "item": "minecraft:oak_wood"
+      },
+      {
+        "item": "minecraft:spruce_log"
+      },
+      {
+        "item": "minecraft:spruce_wood"
+      }
+    ],
+    "B": {
+      "item": "minecraft:enchanting_table"
+    },
+    "C": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "result": {
+    "id": "minekraft_imsm:randomlittlewoodencabin",
+    "count": 1
+  }
+}

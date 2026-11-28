@@ -1,0 +1,62 @@
+# mk_imsm
+
+Instant Massive Structures Mod for Minecraft Java Edition 1.21.1 and NeoForge **21.1.268**. Install [minekraft_imsm-1.0.0.jar](dist/minekraft_imsm-1.0.0.jar) in the server and client `mods/` directories. Use Java 21. The JAR includes all 852 generator blocks and items, the original 952 templates, the legacy state table, and 55 crafting recipes.
+
+## Build a structure
+
+Place a generator to start building on the server. For example, use `/give @s minekraft_imsm:blockhouse` and place it on the ground. The first creative tab is **mk_imsm**. The other 20 tabs retain the original categories and icons. Directional variants such as `publichospitalsmallwest` have their direction built into the template. Turning the player leaves that direction fixed.
+
+**Sneak-place** a generator to stage it. The following right-click controls apply to ordinary schematic generators.
+
+| Held item | Action |
+| --- | --- |
+| Redstone dust | Show the original three glass outline planes. Glass occupies empty cells and is cleared on the next interaction or when the generator is removed. |
+| Book | Toggle whether schematic air clears existing blocks. This setting belongs to the player, generator type, and dimension. |
+| Fire charge | Erase the old port's removal volume at this generator. Its axes can differ from the visible building. |
+| Empty hand or another item | Generate the structure using the current settings. |
+
+Live generators animate for their owner within the original 100-block activation distance. Aircraft, boats and buses ask the owner for a distance in chat. Aircraft accept distances of 61 blocks and up. Use `/imsm ride` by your ferris wheel or freefall, then step into the boarding position. Use the command again to leave the ride.
+
+## Undo, removers and commands
+
+**Undo clears blocks.** Replacing terrain or an inventory discards its previous contents. The last-build target belongs to the acting player and dimension. Removing a live animation stops its motion and leaves the current frame in the world.
+
+| Command or block | Effect |
+| --- | --- |
+| `/undo`, `/imsm undo`, `removerlast` | Cancel or erase the last schematic using its generated footprint. |
+| `/removelive`, `/imsm removelive` | Stop all the owner's animations in the current dimension. |
+| `livestructureremover` | Stop one of the owner's animations within two blocks of its bounds. |
+| `remover8`, `remover16`, `remover32`, `remover64` | Clear 16 × 1 × 16, 16 × 256 × 16, 32 × 256 × 32, or 64 × 256 × 64 cells respectively. Volumes extend towards negative X, positive Y and negative Z. |
+| `/maze`, `/imsm maze` | Open the owner's default or six-step manual maze dialogue. |
+| `/ride`, `/imsm ride` | Board or leave the owner's ride. Vanilla's argument-taking ride commands are also available. |
+| `/imsm generate <id> <x> <y> <z>` | Activate a generator at the given position. Requires permission level 2. The console has its own undo target per dimension. Use the lowercase ID without its namespace. |
+
+For example, run `imsm generate transporthighway2eastwest 144 160 0` from the console. Original aliases include `/ridethis`, `/ridestructure`, `/mazegen`, `/generatemaze`, `/liveremove`, `/removelivestructures` and `/livestructuresremove`.
+
+The checkerboard, giant-block landscape and cloud generators retain their spiral traversal and redstone row settings. Dye changes the giant-block scale. Sneak-place these generators to configure them before activation.
+
+## Configuration and saves
+
+NeoForge writes `config/minekraft_imsm-server.toml` on first launch. The test server used these defaults.
+
+```toml
+[generation]
+blocksPerTick = 4096
+maxGenerationMillisPerTick = 10
+```
+
+The ranges are 200–65,536 work units and 1–40 ms. All players and dimensions share one tick budget. Template cells, block entities, entities and queued neighbor updates each consume work. Chunk loads, lighting, template decoding and a single world operation can take longer than the time allowance. IMSM preserves the server port's block placement limits of Y 0 through 255.
+
+Each dimension stores its player jobs and animations in `data/minekraft_imsm.dat` under its save directory. After a restart, a player's unfinished work resumes when they enter that dimension. Console jobs resume on server startup. A completed build's undo target lasts for the current server session.
+
+## Build and verification
+
+```sh
+./gradlew --no-daemon build
+```
+
+The build produces `build/libs/minekraft_imsm-1.0.0.jar` using the pinned NeoForge version and Java 21 toolchain. The source package is `com.kzarshenas.minekraft.imsm`. The conversion data and original templates are included as resources, so building and playing require no legacy installation.
+
+See [the ID map](research/ID-MAP.md) for every migrated block and item. [The verification report](STATUS-CODEX.md) records the dedicated-server checks, client model audit, reproducible commands and compatibility differences.
+
+Original IMSM by **SimJoo**. The 1.8 credits acknowledge Alex from the Lucky Block Mod. This standalone port follows the owner's `1.0-server.1` server build.
