@@ -90,7 +90,8 @@ final class Generation extends SavedData {
             if (!placements.isEmpty()) {
                 var next = placements.removeFirst();
                 var pos = BlockPos.of(next.pos);
-                if (level.getBlockState(pos).getBlock() instanceof GeneratorBlock block && block.generator.id().equals(next.id))
+                if (level.getBlockState(pos).getBlock() instanceof GeneratorBlock block && block.generator.id().equals(next.id)
+                        && (!block.generator.stagesBuild() || Imsm.INSTANT_BUILD.get()))
                     Controls.activate(this, block.generator, pos, net.minecraft.world.item.ItemStack.EMPTY);
                 return true;
             }
@@ -143,8 +144,9 @@ final class Generation extends SavedData {
             data.setDirty();
         }
     }
+    static final int MIN_GENERATION_Y = 0, MAX_GENERATION_Y = 255;
     static boolean canPlace(ServerLevel level, BlockPos pos) {
-        return pos.getY() >= 0 && pos.getY() < 256 && level.isInWorldBounds(pos);
+        return pos.getY() >= MIN_GENERATION_Y && pos.getY() <= MAX_GENERATION_Y && level.isInWorldBounds(pos);
     }
     static void write(ServerLevel level, BlockPos pos, BlockState state) {
         if (canPlace(level,pos) && state != level.getBlockState(pos))

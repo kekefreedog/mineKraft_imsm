@@ -4,9 +4,9 @@ Instant Massive Structures Mod for Minecraft Java Edition 1.21.1 and NeoForge **
 
 ## Build a structure
 
-Place a generator to start building on the server. For example, use `/give @s minekraft_imsm:blockhouse` and place it on the ground. The first creative tab is **mk_imsm**. The other 20 tabs retain the original categories and icons. Directional variants such as `publichospitalsmallwest` have their direction built into the template. Turning the player leaves that direction fixed.
+Place a generator to mark the build site. Right-click the placed block with an empty hand or any item to start building on the server. Sneak-right-click or break it to cancel. In survival, a cancelled generator drops as an item. Anyone who can interact with the block can confirm it. The build and undo belong to the player who confirms. For example, use `/give @s minekraft_imsm:blockhouse` and place it on the ground. The 21 IMSM creative groups appear together at the end of the inventory tabs. **mk_imsm** is the first of these groups. Directional variants such as `publichospitalsmallwest` have their direction built into the template. Turning the player leaves that direction fixed.
 
-**Sneak-place** a generator to stage it. The following right-click controls apply to ordinary schematic generators.
+Set `generation.instantBuild = true` to restore the original controls. In this mode, normal placement starts the build on the next server tick. **Sneak-place** a generator to stage it. The following right-click controls then apply to ordinary schematic generators.
 
 | Held item | Action |
 | --- | --- |
@@ -16,6 +16,18 @@ Place a generator to start building on the server. For example, use `/give @s mi
 | Empty hand or another item | Generate the structure using the current settings. |
 
 Live generators animate for their owner within the original 100-block activation distance. Aircraft, boats and buses ask the owner for a distance in chat. Aircraft accept distances of 61 blocks and up. Use `/imsm ride` by your ferris wheel or freefall, then step into the boarding position. Use the command again to leave the ride.
+
+## Placement preview
+
+Hold a generator in either hand and aim at a block face. A green outline shows the space the structure will occupy. The numbers below the crosshair give its width (X), height (Y) and depth (Z) in blocks. The outline follows your aim, including side faces and replaceable blocks such as short grass. The held variant determines the orientation. If both hands hold a generator, the main hand takes priority.
+
+The outline turns red when the client detects a blocked placement or a build limit. A partly clipped structure shows the writable dimensions. When the entire footprint is outside the build limits, the marker stays at the placement point. Existing terrain inside the outline is allowed because IMSM can build through it.
+
+Live generators show the initial frame and any stationary base. The four volume removers show the area they clear. The checkerboard, world magnifier, cloud field, undo and live-removal tools show a labelled activation point because their extent depends on server settings, randomness or the owner's history.
+
+Once a generator is placed, everyone within 64 blocks can see its outline and a world label above the generator, even with empty hands. Pending generators survive chunk unloads and restarts. Existing generator blocks in migrated worlds are ready to preview and confirm. Removers retain their immediate placement behaviour.
+
+The preview is local to your client and enabled by default. Set `placementPreview = false` in `config/minekraft_imsm-client.toml` to hide both the outline and the dimensions. Previewing a placement sends no packets and places no blocks.
 
 ## Undo, removers and commands
 
@@ -33,7 +45,7 @@ Live generators animate for their owner within the original 100-block activation
 
 For example, run `imsm generate transporthighway2eastwest 144 160 0` from the console. Original aliases include `/ridethis`, `/ridestructure`, `/mazegen`, `/generatemaze`, `/liveremove`, `/removelivestructures` and `/livestructuresremove`.
 
-The checkerboard, giant-block landscape and cloud generators retain their spiral traversal and redstone row settings. Dye changes the giant-block scale. Sneak-place these generators to configure them before activation.
+The checkerboard, giant-block landscape and cloud generators retain their spiral traversal and redstone row settings. Dye changes the giant-block scale. Their legacy item-based settings are available when `instantBuild` is enabled. Sneak-place the generator first to configure it.
 
 ## Configuration and saves
 
@@ -41,6 +53,7 @@ NeoForge writes `config/minekraft_imsm-server.toml` on first launch. The test se
 
 ```toml
 [generation]
+instantBuild = false
 blocksPerTick = 4096
 maxGenerationMillisPerTick = 10
 ```

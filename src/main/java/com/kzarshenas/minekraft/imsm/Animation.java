@@ -22,18 +22,14 @@ final class Animation {
 
     Animation(Imsm.Generator def, BlockPos anchor) {
         generator = def.id();
-        x = anchor.getX() - def.shift()[0]; y = anchor.getY() - def.shift()[1]; z = anchor.getZ() - def.shift()[2];
+        var start = def.firstFrameAnchor(anchor);
+        x = start.getX(); y = start.getY(); z = start.getZ();
         delay = def.delay();
         waiting = moving();
     }
     String name() { return Imsm.CATALOG.get(generator).template(); }
-    boolean aircraft() {
-        return switch (name()) {
-            case "liveplane", "liveairplane", "liveflyingship1", "liveflyingship2", "liveairballoon", "live_flying_helicopter" -> true;
-            default -> false;
-        };
-    }
-    boolean moving() { return aircraft() || name().equals("liveboat") || name().startsWith("live_bus"); }
+    boolean aircraft() { return Imsm.CATALOG.get(generator).aircraft(); }
+    boolean moving() { return Imsm.CATALOG.get(generator).moving(); }
     boolean wheel() { return name().equals("live_ferriswheel"); }
     boolean drop() { return name().equals("live_fair_freefall"); }
     boolean near(Vec3 pos, int margin) {
@@ -70,7 +66,7 @@ final class Animation {
             return true;
         }
         var pos = new BlockPos(x,y,z);
-        frame = new BuildJob(name() + slide, pos, true);
+        frame = new BuildJob(Imsm.CATALOG.get(generator).frameName(slide), pos, true);
         Generation.write(o.level, pos, Blocks.AIR.defaultBlockState());
         ready = true;
         return true;

@@ -50,7 +50,7 @@ public class ServerChecks {
     }
     private static void use(ServerPlayer player,BlockPos pos, ItemStack stack) {
         player.setItemInHand(InteractionHand.MAIN_HAND,stack);
-        level.getBlockState(pos).useItemOn(stack,level,player,InteractionHand.MAIN_HAND,hit(pos));
+        player.gameMode.useItemOn(player,level,stack,InteractionHand.MAIN_HAND,hit(pos));
     }
     @SubscribeEvent public static void commands(RegisterCommandsEvent event) {
         event.getDispatcher().register(Commands.literal("imsmtest").requires(s -> s.hasPermission(4)).executes(ctx -> {
@@ -90,16 +90,39 @@ public class ServerChecks {
                 check(processed>0 && processed<=Imsm.CELLS.get(),"shared schematic budget: "+processed+" cells in one server tick");
                 a.builds.remove(aJob); b.builds.remove(bJob);
                 a.last=null; b.last=null; a.pendingUndo=null; b.pendingUndo=null;
-                place(alice,"blockhouse",HOUSE,true);
-                var obstacle = HOUSE.west();
+                check(!Imsm.INSTANT_BUILD.get(), "two-step placement is the server default");
+                var staged = HOUSE.east(20);
+                Imsm.INSTANT_BUILD.set(true);
+                place(alice,"blockhouse",staged,true);
+                var obstacle = staged.west();
                 level.setBlockAndUpdate(obstacle,Blocks.DIAMOND_BLOCK.defaultBlockState());
-                use(alice,HOUSE,new ItemStack(Items.REDSTONE));
-                check(!a.glass.isEmpty() && level.getBlockState(obstacle).is(Blocks.DIAMOND_BLOCK),"outline only in air");
-                use(alice,HOUSE,new ItemStack(Items.BOOK));
-                check(a.glass.isEmpty() && !a.replace.get("blockhouse") && b.replace.isEmpty(),"preview cleanup and per-player book settings");
-                use(alice,HOUSE,ItemStack.EMPTY);
+                use(alice,staged,new ItemStack(Items.REDSTONE));
+                check(!a.glass.isEmpty() && level.getBlockState(obstacle).is(Blocks.DIAMOND_BLOCK),"legacy outline only in air");
+                use(alice,staged,new ItemStack(Items.BOOK));
+                check(a.glass.isEmpty() && !a.replace.get("blockhouse") && b.replace.isEmpty(),"legacy preview cleanup and per-player settings");
+                level.removeBlock(staged,false);
+                place(bob,"blockhouse",staged,false);
+                check(b.placements.size()==1,"instantBuild queues normal placement");
+                b.step();
+                check(b.last != null && b.last.name.equals("blockhouse") && level.isEmptyBlock(staged),"instantBuild activates without confirmation");
+                b.builds.clear(); b.last=null;
+                Imsm.INSTANT_BUILD.set(false);
+
+                place(bob,"blockhouse",HOUSE,false);
                 place(bob,"blockgianttree",TREE,false);
-                stage=1; ticks=0;
+                var cancel = HOUSE.east(14);
+                place(alice,"blockcheckerboard",cancel,false);
+                alice.setShiftKeyDown(true);
+                use(alice,cancel,new ItemStack(Items.BRICK));
+                alice.setShiftKeyDown(false);
+                check(level.isEmptyBlock(cancel) && a.terrain.isEmpty(),"sneak-use with an item cancels a pending landscape");
+                check(!level.getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class,new AABB(cancel).inflate(1),
+                    e -> e.getItem().is(BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath(Imsm.ID,"blockcheckerboard")))).isEmpty(),
+                    "survival cancel drops the generator");
+                place(alice,"blockhouse",cancel,false);
+                alice.gameMode.destroyBlock(cancel);
+                check(level.isEmptyBlock(cancel) && a.builds.isEmpty(),"breaking cancels a pending schematic");
+                stage=6; ticks=0;
             } catch (Throwable ex) { stage=0; ex.printStackTrace(); System.out.println("IMSM_TEST_FAILED " + ex); }
             return 1;
         }));
@@ -108,15 +131,26 @@ public class ServerChecks {
         if (stage==0) return;
         try {
             if (++ticks>1000) throw new AssertionError("Timeout at stage "+stage);
-            if (stage==1 && !a.active() && !b.active()) {
+            if (stage==6 && ticks >= 4) {
+                check(level.getBlockState(HOUSE).getBlock() instanceof GeneratorBlock pending
+                    && pending.generator.template().equals("blockhouse") && pending.generator.anchor(HOUSE).equals(HOUSE)
+                    && level.isEmptyBlock(HOUSE.offset(-5,0,-7)) && !a.active() && !b.active(),
+                    "pending house exposes its footprint key and anchor, with no generation after four ticks");
+                use(alice,HOUSE,new ItemStack(Items.REDSTONE));
+                use(bob,TREE,ItemStack.EMPTY);
+                check(level.isEmptyBlock(HOUSE) && level.isEmptyBlock(TREE), "any item or empty hand confirms");
+                stage=1;
+            } else if (stage==1 && !a.active() && !b.active()) {
                 check(level.getBlockState(HOUSE.offset(-5,0,-7)).is(Blocks.COBBLESTONE),"staged house built");
-                check(level.getBlockState(TREE.offset(-8,0,-10)).is(Blocks.OAK_LOG),"tree generated on ordinary placement");
+                check(level.getBlockState(TREE.offset(-8,0,-10)).is(Blocks.OAK_LOG),"pending tree generated on confirmation");
                 check(a.last.name.equals("blockhouse") && b.last.name.equals("blockgianttree"),"separate undo targets");
                 place(alice,"removerlast",HOUSE.east(3),false);
                 stage++;
             } else if (stage==2 && !a.active()) {
                 check(level.isEmptyBlock(HOUSE.offset(-5,0,-7)) && level.getBlockState(TREE.offset(-8,0,-10)).is(Blocks.OAK_LOG),"undo block preserved other player's build");
                 place(alice,"liveboat",LIVE,false);
+                check(a.live.isEmpty() && level.getBlockState(LIVE).getBlock() instanceof GeneratorBlock, "live boat waits for confirmation");
+                use(alice,LIVE,ItemStack.EMPTY);
                 alice.setPos(LIVE.getX()+200,LIVE.getY(),LIVE.getZ());
                 stage++;
             } else if (stage==3 && !a.live.isEmpty()) {

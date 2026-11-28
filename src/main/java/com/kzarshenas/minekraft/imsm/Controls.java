@@ -50,8 +50,7 @@ final class Controls {
             return;
         }
 
-        var offset = def.offset();
-        var anchor = pos.offset(offset[0],offset[1],offset[2]);
+        var anchor = def.anchor(pos);
         boolean air = owner.replace.getOrDefault(id, def.air());
         if (def.slides() > 0) {
             var a = new Animation(def, anchor);
@@ -68,6 +67,7 @@ final class Controls {
             owner.tell(air ? "Schematic air will leave existing blocks in place." : "Schematic air will clear existing blocks.");
         } else if (held.is(Items.REDSTONE)) {
             var t = Template.get(def.template());
+            var offset = def.offset();
             owner.previewAnchor = pos.asLong();
             for (int i=0;i<t.length;i++) for (int j=0;j<t.height;j++) {
                 // The 1.8 outline consists of the three planes touching the generator.

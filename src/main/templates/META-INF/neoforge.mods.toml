@@ -21,3 +21,6 @@ type="required"
 versionRange="${minecraft_version_range}"
 ordering="NONE"
 side="BOTH"
+
+[[mixins]]
+config="minekraft_imsm.mixins.json"

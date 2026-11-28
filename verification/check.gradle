@@ -7,6 +7,12 @@ allprojects {
             programArguments.addAll('--mod', project.mod_id, '--client', '--output', file('build/verification/generated').absolutePath,
                 '--existing', file('src/main/resources').absolutePath)
         }
+        neoForge.runs.create('previewCheck') {
+            client()
+            gameDirectory.set(layout.projectDirectory.dir('build/verification/preview-client'))
+            programArguments.addAll('--quickPlaySingleplayer', 'preview-test', '--width', '854', '--height', '480')
+            systemProperty 'imsm.verifyPreview', 'true'
+        }
         neoForge.runs.configureEach {
             if (name == 'server') gameDirectory.set(layout.projectDirectory.dir(
                 providers.gradleProperty('imsmTestDir').getOrElse('build/verification/server')))

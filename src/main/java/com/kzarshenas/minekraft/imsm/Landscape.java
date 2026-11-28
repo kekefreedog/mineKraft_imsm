@@ -31,10 +31,14 @@ final class Landscape {
         return switch (id) { case "blockcloud" -> 8; case "blockcheckerboard" -> 32; default -> 64; };
     }
 
+    static BlockPos removalCell(int x, int y, int z, int cell, int height, int length) {
+        return new BlockPos(x - cell / length / height, y + cell / length % height, z - cell % length);
+    }
+
     boolean step(Generation.Owner owner) {
         var level = owner.level;
         if (width > 0) {
-            Generation.write(level, new BlockPos(x - cell / length / height, y + cell / length % height, z - cell % length), Blocks.AIR.defaultBlockState());
+            Generation.write(level, removalCell(x, y, z, cell, height, length), Blocks.AIR.defaultBlockState());
             return ++cell == width * height * length;
         }
         if (cell == 0) {

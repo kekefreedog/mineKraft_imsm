@@ -19,6 +19,7 @@ import net.neoforged.neoforge.data.event.GatherDataEvent;
 public class ModelCheck {
     @SubscribeEvent
     public static void check(GatherDataEvent event) throws Exception {
+        PreviewGeometryCheck.run();
         var manager = event.getResourceManager(PackType.CLIENT_RESOURCES);
         var definitions = new HashMap<ResourceLocation, List<BlockStateModelLoader.LoadedJson>>();
         for (var e : manager.listResources("blockstates", id -> id.getPath().endsWith(".json")).entrySet())

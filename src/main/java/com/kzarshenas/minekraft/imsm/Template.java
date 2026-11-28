@@ -35,6 +35,7 @@ final class Template {
         } catch (IOException ex) { throw new UncheckedIOException(ex); }
     }
 
+    final SchematicSize dimensions;
     final int width, height, length, size;
     final ListTag tiles, entities;
     private final byte[] blocks, data;
@@ -56,9 +57,10 @@ final class Template {
     }
 
     private Template(CompoundTag tag) {
-        width = tag.getShort("Width");
-        length = tag.getShort("Length");
-        height = tag.getShort("Height");
+        dimensions = SchematicSize.fromTag(tag);
+        width = dimensions.width();
+        length = dimensions.length();
+        height = dimensions.height();
         size = Math.multiplyExact(width * length, height);
         blocks = tag.getByteArray("Blocks");
         data = tag.getByteArray("Data");
@@ -74,9 +76,8 @@ final class Template {
         }
     }
 
-    // Both the old harvest position and the schematic center subtract floor(size / 2).
     BlockPos corner(BlockPos anchor) {
-        return anchor.offset(1 - 2 * (width / 2), 0, 1 - 2 * (length / 2));
+        return dimensions.corner(anchor);
     }
     BlockPos position(BlockPos corner, int cell) {
         return corner.offset(cell % width, cell / width / length, cell / width % length);

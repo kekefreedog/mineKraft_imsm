@@ -871,5 +871,14 @@
   "itemGroup.minekraft_imsm.utility": "mk_imsm · Utility",
   "itemGroup.minekraft_imsm.structures": "mk_imsm",
   "itemGroup.minekraft_imsm.other": "mk_imsm · Other Structures",
-  "itemGroup.minekraft_imsm.livestructures": "mk_imsm · Live Structures"
+  "itemGroup.minekraft_imsm.livestructures": "mk_imsm · Live Structures",
+  "preview.minekraft_imsm.size": "%s × %s × %s",
+  "preview.minekraft_imsm.clipped": " (clipped to build limits)",
+  "preview.minekraft_imsm.outside": "Outside IMSM build limits",
+  "preview.minekraft_imsm.blocked": " (placement blocked)",
+  "preview.minekraft_imsm.blockcloud": "Cloud field · random positions",
+  "preview.minekraft_imsm.blockcheckerboard": "Checkerboard · configured rows",
+  "preview.minekraft_imsm.blockbigworld": "World magnifier · configured rows and scale",
+  "preview.minekraft_imsm.removerlast": "Undo · last build",
+  "preview.minekraft_imsm.livestructureremover": "Stop a nearby live structure"
 }

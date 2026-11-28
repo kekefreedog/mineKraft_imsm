@@ -1,0 +1,208 @@
+package com.kzarshenas.minekraft.imsm;
+
+import java.io.IOException;
+import com.mojang.blaze3d.platform.NativeImage;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.Screenshot;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.protocol.game.ClientboundLevelChunkWithLightPacket;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.GameType;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.phys.*;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.EventPriority;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.client.event.*;
+
+@EventBusSubscriber(modid = Imsm.ID, value = Dist.CLIENT)
+public final class PreviewFrameCheck {
+    private static final BlockPos SUPPORT = new BlockPos(1000, 160, 1000);
+    private static final BlockPos PENDING = SUPPORT.west(2);
+    private static final boolean ENABLED = Boolean.getBoolean("imsm.verifyPreview");
+    private static boolean prepared, captured;
+    private static int step, ticks, requested = -1, receivedAt = -1;
+    private static NativeImage before, beforeHud;
+    enum Case {
+        HOUSE, OFFHAND, SIDE, GRASS, BLOCKED, CLIPPED, DISABLED, MISS, EMPTY, PENDING_LOADED, PENDING_TOGGLED, PENDING_REMOVED, PENDING_ADDED;
+        boolean pending() { return ordinal() >= PENDING_LOADED.ordinal(); }
+        boolean red() { return this == BLOCKED || this == CLIPPED; }
+        boolean hidden() { return this == DISABLED || this == MISS || this == EMPTY || this == PENDING_TOGGLED || this == PENDING_REMOVED; }
+    }
+    private static final Case[] CASES = Case.values();
+
+    @SubscribeEvent
+    public static void prepare(ClientTickEvent.Post event) {
+        var mc = Minecraft.getInstance();
+        if (!ENABLED) return;
+        if (++ticks % 200 == 0) {
+            var player = mc.player;
+            System.out.println("IMSM_PREVIEW_WAIT step=" + step + " screen=" + mc.screen
+                + " pos=" + (player == null ? null : player.blockPosition())
+                + " aim=" + (mc.hitResult instanceof BlockHitResult b ? b.getType() + " " + b.getBlockPos() : mc.hitResult));
+            if (ticks >= 1400) throw new AssertionError("No preview frame in 1400 client ticks");
+        }
+        if (prepared && mc.player != null) {
+            mc.player.setYRot(180);
+            mc.player.setXRot(29);
+        }
+        if (prepared || mc.player == null || mc.level == null || mc.getSingleplayerServer() == null) return;
+        prepared = true;
+        CreativeTabOrderCheck.check();
+        var server = mc.getSingleplayerServer();
+        var id = mc.player.getUUID();
+        server.execute(() -> {
+            var player = server.getPlayerList().getPlayer(id);
+            player.setGameMode(GameType.CREATIVE);
+            var level = player.serverLevel();
+            for (var p : BlockPos.betweenClosed(SUPPORT.offset(-2, 0, -2), SUPPORT.offset(2, 6, 4)))
+                level.setBlockAndUpdate(p, Blocks.AIR.defaultBlockState());
+            level.setBlockAndUpdate(SUPPORT, Blocks.STONE.defaultBlockState());
+            level.setBlockAndUpdate(SUPPORT.east(), Blocks.DIRT.defaultBlockState());
+            level.setBlockAndUpdate(SUPPORT.east().above(), Blocks.SHORT_GRASS.defaultBlockState());
+            level.setBlockAndUpdate(SUPPORT.south(3), Blocks.STONE.defaultBlockState());
+            player.connection.teleport(SUPPORT.getX() + 0.5, SUPPORT.getY() + 1, SUPPORT.getZ() + 3.5, 180, 29);
+        });
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void before(RenderLevelStageEvent event) {
+        if (!ENABLED || step >= CASES.length || event.getStage() != RenderLevelStageEvent.Stage.AFTER_BLOCK_ENTITIES) return;
+        var mc = Minecraft.getInstance();
+        if (!prepared || mc.screen != null || mc.player == null || mc.player.blockPosition().getY() != 161
+                || !(mc.hitResult instanceof BlockHitResult hit) || hit.getType() != HitResult.Type.BLOCK
+                || !SUPPORT.equals(hit.getBlockPos())) return;
+        var test = CASES[step];
+        if (!test.pending() && !mc.level.isEmptyBlock(PENDING)) return;
+        var hand = test == Case.OFFHAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND;
+        var id = test == Case.CLIPPED ? "remover16" : "blockhouse";
+        var item = BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath(Imsm.ID, id));
+        mc.player.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY);
+        mc.player.setItemInHand(InteractionHand.OFF_HAND, ItemStack.EMPTY);
+        if (!test.pending() && test != Case.EMPTY) mc.player.setItemInHand(hand, new ItemStack(item));
+        if (test.pending() && test != Case.PENDING_TOGGLED) {
+            var pendingState = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath(Imsm.ID, "blockhouse")).defaultBlockState();
+            if (requested != step) {
+                requested = step;
+                receivedAt = -1;
+                var server = mc.getSingleplayerServer();
+                var uuid = mc.player.getUUID();
+                server.execute(() -> {
+                    var viewer = server.getPlayerList().getPlayer(uuid);
+                    var level = viewer.serverLevel();
+                    if (test == Case.PENDING_LOADED) {
+                        // A migrated block arrives as ordinary chunk data, without a placement event.
+                        var chunk = level.getChunkAt(PENDING);
+                        chunk.setBlockState(PENDING, pendingState, false);
+                        viewer.connection.send(new ClientboundLevelChunkWithLightPacket(chunk, level.getLightEngine(), null, null));
+                    } else {
+                        level.setBlockAndUpdate(PENDING, test == Case.PENDING_REMOVED ? Blocks.AIR.defaultBlockState() : pendingState);
+                    }
+                });
+            }
+            if (mc.level.getBlockState(PENDING).isAir() != (test == Case.PENDING_REMOVED)) return;
+            if (receivedAt < 0) receivedAt = ticks;
+            if (ticks - receivedAt < 15) return;
+        }
+        var pos = switch (test) {
+            case GRASS -> SUPPORT.east().above();
+            case BLOCKED -> SUPPORT.south(3);
+            default -> SUPPORT;
+        };
+        var face = test == Case.SIDE ? Direction.WEST : Direction.UP;
+        if (test == Case.GRASS || test == Case.SIDE || test == Case.BLOCKED)
+            mc.hitResult = new BlockHitResult(Vec3.atCenterOf(pos), face, pos, false);
+        if (test == Case.MISS) mc.hitResult = BlockHitResult.miss(hit.getLocation(), hit.getDirection(), hit.getBlockPos());
+        Imsm.PLACEMENT_PREVIEW.set(test != Case.DISABLED && test != Case.PENDING_TOGGLED);
+        var actual = PlacementPreview.aimed(mc);
+        if (test.hidden() || test.pending()) {
+            if (actual != null) throw new AssertionError(test);
+        } else {
+            var anchor = test == Case.GRASS ? pos : pos.relative(face);
+            var expected = PlacementPreview.describe(Imsm.CATALOG.get(id), anchor, test != Case.BLOCKED, -64, 320);
+            if (!expected.equals(actual)) throw new AssertionError(test + " expected " + expected + " got " + actual);
+        }
+        before = Screenshot.takeScreenshot(mc.getMainRenderTarget());
+    }
+
+    private static int changed(NativeImage source, NativeImage after, boolean red) {
+        int changed = 0;
+        for (int y = 0; y < after.getHeight(); y++) for (int x = 0; x < after.getWidth(); x++) {
+            int pixel = after.getPixelRGBA(x, y);
+            if (pixel == source.getPixelRGBA(x, y)) continue;
+            int r = pixel & 255, g = pixel >> 8 & 255, b = pixel >> 16 & 255;
+            if (red ? r > g + 50 && r > b + 50 : g > r + 50 && g > b + 50) changed++;
+        }
+        return changed;
+    }
+
+    private static int labelPixels(NativeImage image) {
+        int count = 0;
+        for (int y = 0; y < image.getHeight(); y++) for (int x = 0; x < image.getWidth(); x++) {
+            int pixel = image.getPixelRGBA(x, y);
+            if (before.getPixelRGBA(x, y) == pixel) continue;
+            int r = pixel & 255, g = pixel >> 8 & 255, b = pixel >> 16 & 255;
+            if (r > 90 && b > 90 && g > r + 40 && g > b + 40) count++;
+        }
+        return count;
+    }
+
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public static void after(RenderLevelStageEvent event) throws IOException {
+        if (before == null || event.getStage() != RenderLevelStageEvent.Stage.AFTER_BLOCK_ENTITIES) return;
+        var mc = Minecraft.getInstance();
+        try (var after = Screenshot.takeScreenshot(mc.getMainRenderTarget())) {
+            int green = changed(before, after, false), red = changed(before, after, true);
+            var test = CASES[step];
+            boolean matches = test.hidden() ? green + red == 0 : test.red() ? red >= 15 && green == 0 : green >= 15 && red == 0;
+            if (!matches)
+                throw new AssertionError(CASES[step] + " outline pixels green=" + green + " red=" + red);
+            if (test.pending() && !test.hidden()) {
+                int textPixels = labelPixels(after);
+                if (textPixels < 10) {
+                    before.writeToFile(mc.gameDirectory.toPath().resolve("label-before.png"));
+                    after.writeToFile(mc.gameDirectory.toPath().resolve("label-after.png"));
+                    throw new AssertionError(test + " world label pixels=" + textPixels);
+                }
+                System.out.println("IMSM_PENDING_WORLD_LABEL " + test + " pixels=" + textPixels);
+            }
+            System.out.printf("IMSM_PREVIEW_FRAME %s green=%d red=%d%n", CASES[step], green, red);
+        } finally {
+            before.close();
+            before = null;
+        }
+        captured = true;
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void beforeHud(RenderGuiEvent.Post event) {
+        if (!captured) return;
+        event.getGuiGraphics().flush();
+        beforeHud = Screenshot.takeScreenshot(Minecraft.getInstance().getMainRenderTarget());
+    }
+
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public static void hud(RenderGuiEvent.Post event) throws IOException {
+        if (!captured) return;
+        captured = false;
+        var mc = Minecraft.getInstance();
+        event.getGuiGraphics().flush();
+        try (var frame = Screenshot.takeScreenshot(mc.getMainRenderTarget())) {
+            int pixels = changed(beforeHud, frame, CASES[step].red());
+            if (CASES[step].hidden() || CASES[step].pending() ? pixels != 0 : pixels < 10) throw new AssertionError(CASES[step] + " HUD pixels=" + pixels);
+            System.out.printf("IMSM_PREVIEW_HUD %s pixels=%d%n", CASES[step], pixels);
+            frame.writeToFile(mc.gameDirectory.toPath().resolve("preview-" + CASES[step].name().toLowerCase(java.util.Locale.ROOT) + ".png"));
+        }
+        beforeHud.close();
+        beforeHud = null;
+        if (++step == CASES.length) {
+            System.out.println("IMSM_PREVIEW_FRAMEBUFFER_OK");
+            mc.stop();
+        }
+    }
+}
