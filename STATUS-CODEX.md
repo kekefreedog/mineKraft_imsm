@@ -1,6 +1,6 @@
 # IMSM port status
 
-Verified on November 28, 2026 with Temurin 21.0.13.1+2, Minecraft 1.21.1 and NeoForge 21.1.268. The [release JAR](dist/minekraft_imsm-1.0.0.jar) is 3,791,032 bytes. Its SHA-256 is `54f3df4b437aefbff80deb9b5b6bec606f60671c537d747ef18b55be6cd81f94`.
+Verified on November 29, 2026 with Temurin 21.0.13.1+2, Minecraft 1.21.1 and NeoForge 21.1.268. The [release JAR](dist/minekraft_imsm-1.0.0.jar) is 3,792,452 bytes. Its SHA-256 is `0cfc4588186094dc2ee24ff9a963ffee8ae295003af4d777da1a7897c0e8817e`.
 
 ## Port inventory
 
@@ -53,19 +53,21 @@ The headless client-data run used Minecraft's blockstate model loader for every 
 
 The client reads the three schematic dimensions and shares the generation code's anchor, corner and frame placement calculations. The preview audit compared all 827 ordinary generators, 16 live generators and four volume removers against their expected extents. For live generators it checked every frame at the initial position and included the stationary base when present. All 847 matched. The two history-dependent removers and three landscape generators showed their labelled activation points while held. All 846 build-generating blocks have a footprint once placed, including the three procedural landscapes. The audit also exercised partial and complete clipping at the legacy build limits.
 
-An automated Minecraft client on Apple M2 OpenGL 4.1 captured the world framebuffer before and after the production render event and checked the HUD separately. Fourteen framebuffer cases passed. A separate key-input check kept Use down for 24 client ticks with the crosshair on the newly placed generator. The house stayed pending. Releasing Use and clicking again built the house and produced cobblestone at its expected first cell.
+The Minecraft client passed 17 framebuffer cases with its window hidden. The fixture compared the world framebuffer before and after preview rendering and checked the HUD separately. It rotated the camera and waited for Minecraft's crosshair hit result before sampling each staged case. A key-input check kept Use down for 24 client ticks with the crosshair on the newly placed generator. The house stayed pending. Releasing Use and clicking again built the house and produced cobblestone at its expected first cell.
 
 | Client case | Framebuffer result |
 | --- | --- |
 | House in main hand, house in offhand, side-face placement, replaceable short grass | Green outline and **6 × 8 × 9** below the crosshair |
 | Player obstructing placement, volume remover clipped at Y 255 | Red outline and red explanatory HUD text |
-| Preview disabled, ray miss, empty hands with no pending generator nearby | Zero preview pixels in both the world and the HUD |
-| Empty-handed observer, pending house received with a full chunk | Green outline and **6 × 8 × 9** rendered above the generator. The test counted 368 world-label pixels. |
-| Pending generator removed, or preview disabled with a generator still present | Zero preview pixels |
-| Another pending generator received through an ordinary block update | The same outline and 456 world-label pixels appeared after the chunk mesh rebuilt. |
-| Placed checkerboard with one configured row | The empty-handed observer received the settings and drew the **32 × 1 × 32** outline and label. The capture contained 591 world-label pixels. [Checkerboard capture](research/landscape-preview.png) |
+| Preview disabled, ray miss, or empty hands with no pending generator | Zero changed pixels in both the world and the HUD |
+| Aim at the pending house received with a full chunk, aim at nearby stone, then aim back | The green outline and **6 × 8 × 9** world label appeared, disappeared and returned. The house stayed in view and both hands stayed empty. |
+| Disable previews while targeting the house | Zero changed pixels |
+| Remove the pending house while aiming at it | The same ray hit the stone backing the removed block. Zero changed pixels. |
+| Aim at a new pending house received through an ordinary block update | The green outline and world label appeared. [Targeted house capture](research/placement-preview.png) |
+| Aim at a placed checkerboard with one configured row | The empty-handed observer saw the **32 × 1 × 32** outline and world label from the synced settings. [Checkerboard capture](research/landscape-preview.png) |
+| Keep aiming at the house after confirming the build | The crosshair hit generated cobblestone. With empty hands, there were zero changed pixels in the world and HUD. |
 
-Each client derives schematic and live footprints from the generator ID and position. The three landscape blocks additionally save the placer's settings in a block entity and send them with vanilla updates. The checkerboard test generated both far corners of its preview. The magnifier check included its Y 0–255 columns. A second player confirmed the cloud field, and the union of the actual cloud jobs matched the preview after a saved cursor was restored. An existing landscape block with no settings uses the original defaults. A cloud field in that case uses a position-derived seed. [Pending house capture](research/placement-preview.png)
+Each client derives schematic and live footprints from the generator ID and position. The three landscape blocks additionally save the placer's settings in a block entity and send them with vanilla updates. The checkerboard test generated both far corners of its preview. The magnifier check included its Y 0–255 columns. A second player confirmed the cloud field, and the union of the actual cloud jobs matched the preview after a saved cursor was restored. An existing landscape block with no settings uses the original defaults. A cloud field in that case uses a position-derived seed.
 
 Both client fixtures registered two foreign tabs. The model-data run exercised ordinary NeoForge ordering edges. The framebuffer run gave a foreign tab an explicit request to follow IMSM and gave the second foreign tab a dependency on the first. Both sorted lists preserved the foreign pair's order and ended with the 21 original IMSM categories from `structures` through `livestructures`. Each run printed the entire list as `IMSM_TAB_TAIL_OK`. NeoForge displays its pinned search, hotbar, operator and inventory controls separately. The tests used an isolated client installation.
 
@@ -94,7 +96,7 @@ graphicsMode:0
 guiScale:2
 ```
 
-Run `./gradlew --no-daemon -I verification/check.gradle runPreviewCheck` with a working OpenGL display. It prints `IMSM_PREVIEW_FRAMEBUFFER_OK` and saves `preview-*.png` in the isolated client directory. Pixel counts vary with the display. The assertions check colour, visibility and geometry.
+Run `./gradlew --no-daemon -I verification/check.gradle -PimsmHidePreviewWindow=true runPreviewCheck` with a working OpenGL display. The fixture hides the game window at its first client tick. Omit the property to watch the check. A passing run prints `IMSM_DISTINCT_CLICKS_OK` and `IMSM_PREVIEW_FRAMEBUFFER_OK 17 cases` and saves `preview-*.png` in the isolated client directory. Visible previews must draw the expected colour and label. Hidden previews must leave every sampled pixel intact.
 
 The production smoke test accepts an installed NeoForge server, its existing EULA acknowledgement, the JAR, and a fresh working directory. It checks the world using vanilla console predicates and verifies the persisted checkpoint between two real server processes.
 

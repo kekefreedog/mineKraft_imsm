@@ -15,19 +15,19 @@ the block, before building it."
 the size of this one, and if I click again on the block it builds it."
 1. Placing ANY IMSM generator block (schematic + live + landscape generators; NOT the removers' undo behaviour unless the
    same pattern fits) must NOT generate. The block stays in the world as a "pending" generator.
-2. While pending, everyone near it sees the exact boundary box of the structure it will build (same origin/offset/size/
-   orientation logic as the real generation; reuse the geometry code from the hover preview) + W x H x D label.
-   Rendered client-side from block position + facing (+ any data synced via block entity / blockstate) — persistent, not
-   only while holding the item. The hover preview while holding the item stays too.
+2. Each player sees the staged boundary box and W × H × D label only while their crosshair targets the pending
+   generator block. Empty hands work. Looking away hides both, and aiming back restores them while the block is
+   still pending. Building or removing the generator ends its staged preview. Render it client-side from the block
+   position, facing and any synced settings, using the same placement geometry as generation and the held-item preview.
 3. Right-click (use, empty hand or any item) on the pending block => build exactly as before (same result as old instant
    placement, including undo/remover bookkeeping). Sneak + right-click or breaking the block => cancel (block drops/back
    to inventory in survival, no build).
 4. Server-authoritative; works on the dedicated server (NAS) with many players; config option `instantBuild` (default
    false) restores the old behaviour.
 5. Pending generator blocks that already exist in the migrated world (old 1.8 leftovers mapped to minekraft_imsm:*) must
-   just show the box and wait for a right-click — never auto-build on chunk load.
+   wait for a right-click and show the box when targeted. Loading their chunk must never start a build.
 6. Verify: dedicated-server test (place -> nothing built + box data present; use -> structure built identical to before;
-   sneak-use -> cancelled) and a client render check of the persistent box. Update README + STATUS-CODEX.md, rebuild dist/.
+   sneak-use -> cancelled) and client framebuffer checks targeting a pending block, looking away, and targeting its site after building or removal. Update README + STATUS-CODEX.md, rebuild dist/.
 
 ## Owner change (2026-11-28 19:25) — creative tab order
 "In inventory, put the IMSM group blocks at the end, next to the other groups."

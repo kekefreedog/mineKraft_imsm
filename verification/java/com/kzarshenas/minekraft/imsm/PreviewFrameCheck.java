@@ -5,6 +5,7 @@ import com.mojang.blaze3d.platform.NativeImage;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Screenshot;
+import net.minecraft.commands.arguments.EntityAnchorArgument;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -20,6 +21,7 @@ import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.*;
+import org.lwjgl.glfw.GLFW;
 
 @EventBusSubscriber(modid = Imsm.ID, value = Dist.CLIENT)
 public final class PreviewFrameCheck {
@@ -30,10 +32,25 @@ public final class PreviewFrameCheck {
     private static int step, ticks, requested = -1, receivedAt = -1;
     private static NativeImage before, beforeHud;
     enum Case {
-        HOUSE, OFFHAND, SIDE, GRASS, BLOCKED, CLIPPED, DISABLED, MISS, EMPTY, PENDING_LOADED, PENDING_TOGGLED, PENDING_REMOVED, PENDING_ADDED, PENDING_CHECKERBOARD;
+        HOUSE, OFFHAND, SIDE, GRASS, BLOCKED, CLIPPED, DISABLED, MISS, EMPTY,
+        PENDING_LOADED, PENDING_LOOK_AWAY, PENDING_RETARGETED, PENDING_TOGGLED,
+        PENDING_REMOVED, PENDING_ADDED, PENDING_CHECKERBOARD, AFTER_BUILD;
+
         boolean pending() { return ordinal() >= PENDING_LOADED.ordinal(); }
+        boolean aimAtPendingSite() { return pending() && this != PENDING_LOOK_AWAY && this != AFTER_BUILD; }
+        BlockPos expectedTarget() {
+            if (this == PENDING_REMOVED) return PENDING.below();
+            if (this == AFTER_BUILD) return SUPPORT.above().south();
+            return aimAtPendingSite() ? PENDING : SUPPORT;
+        }
+        boolean changesPendingBlock() {
+            return this == PENDING_LOADED || this == PENDING_REMOVED || this == PENDING_ADDED || this == PENDING_CHECKERBOARD;
+        }
         boolean red() { return this == BLOCKED || this == CLIPPED; }
-        boolean hidden() { return this == DISABLED || this == MISS || this == EMPTY || this == PENDING_TOGGLED || this == PENDING_REMOVED; }
+        boolean hidden() {
+            return this == DISABLED || this == MISS || this == EMPTY || this == PENDING_LOOK_AWAY
+                || this == PENDING_TOGGLED || this == PENDING_REMOVED || this == AFTER_BUILD;
+        }
     }
     private static final Case[] CASES = Case.values();
 
@@ -41,6 +58,13 @@ public final class PreviewFrameCheck {
     public static void prepare(ClientTickEvent.Post event) {
         var mc = Minecraft.getInstance();
         if (!ENABLED) return;
+        if (ticks == 0 && Boolean.getBoolean("imsm.hidePreviewWindow")) {
+            long window = mc.getWindow().getWindow();
+            GLFW.glfwHideWindow(window);
+            if (GLFW.glfwGetWindowAttrib(window, GLFW.GLFW_VISIBLE) != GLFW.GLFW_FALSE)
+                throw new AssertionError("Preview check window is still visible");
+            System.out.println("IMSM_PREVIEW_WINDOW_HIDDEN");
+        }
         if (++ticks % 200 == 0) {
             var player = mc.player;
             System.out.println("IMSM_PREVIEW_WAIT step=" + step + " screen=" + mc.screen
@@ -48,13 +72,17 @@ public final class PreviewFrameCheck {
                 + " aim=" + (mc.hitResult instanceof BlockHitResult b ? b.getType() + " " + b.getBlockPos() : mc.hitResult));
             if (ticks >= 1400) throw new AssertionError("No preview frame in 1400 client ticks");
         }
+        if (step >= CASES.length) return;
+        var test = CASES[step];
         if (prepared && mc.player != null) {
-            mc.player.setYRot(180);
-            mc.player.setXRot(29);
-        }
-        if (step == CASES.length) {
-            checkPresses(mc);
-            return;
+            if (test.aimAtPendingSite()) {
+                // The same ray hits the backing block after the generator is removed.
+                mc.player.lookAt(EntityAnchorArgument.Anchor.EYES, Vec3.atBottomCenterOf(PENDING).add(0, 0.15, 0.3));
+            } else {
+                mc.player.setYRot(180);
+                mc.player.setXRot(29);
+            }
+            if (test == Case.AFTER_BUILD && pressStage < 5) checkPresses(mc);
         }
         if (prepared || mc.player == null || mc.level == null || mc.getSingleplayerServer() == null) return;
         prepared = true;
@@ -71,6 +99,7 @@ public final class PreviewFrameCheck {
                 level.setBlockAndUpdate(p, Blocks.AIR.defaultBlockState());
             for (var p : BlockPos.betweenClosed(SUPPORT.offset(-2, 0, -2), SUPPORT.offset(2, 6, 4)))
                 level.setBlockAndUpdate(p, Blocks.AIR.defaultBlockState());
+            level.setBlockAndUpdate(PENDING.below(), Blocks.STONE.defaultBlockState());
             level.setBlockAndUpdate(SUPPORT, Blocks.STONE.defaultBlockState());
             level.setBlockAndUpdate(SUPPORT.east(), Blocks.DIRT.defaultBlockState());
             level.setBlockAndUpdate(SUPPORT.east().above(), Blocks.SHORT_GRASS.defaultBlockState());
@@ -83,10 +112,9 @@ public final class PreviewFrameCheck {
     public static void before(RenderLevelStageEvent event) {
         if (!ENABLED || step >= CASES.length || event.getStage() != RenderLevelStageEvent.Stage.AFTER_BLOCK_ENTITIES) return;
         var mc = Minecraft.getInstance();
-        if (!prepared || mc.screen != null || mc.player == null || mc.player.blockPosition().getY() != 161
-                || !(mc.hitResult instanceof BlockHitResult hit) || hit.getType() != HitResult.Type.BLOCK
-                || !SUPPORT.equals(hit.getBlockPos())) return;
+        if (!prepared || mc.screen != null || mc.player == null || !mc.player.blockPosition().equals(SUPPORT.south(3).above())) return;
         var test = CASES[step];
+        if (test == Case.AFTER_BUILD && pressStage < 5) return;
         if (!test.pending() && !mc.level.isEmptyBlock(PENDING)) return;
         var hand = test == Case.OFFHAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND;
         var id = test == Case.CLIPPED ? "remover16" : "blockhouse";
@@ -94,7 +122,7 @@ public final class PreviewFrameCheck {
         mc.player.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY);
         mc.player.setItemInHand(InteractionHand.OFF_HAND, ItemStack.EMPTY);
         if (!test.pending() && test != Case.EMPTY) mc.player.setItemInHand(hand, new ItemStack(item));
-        if (test.pending() && test != Case.PENDING_TOGGLED) {
+        if (test.changesPendingBlock()) {
             String name = test == Case.PENDING_CHECKERBOARD ? "blockcheckerboard" : "blockhouse";
             var pendingState = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath(Imsm.ID, name)).defaultBlockState();
             if (requested != step) {
@@ -119,9 +147,10 @@ public final class PreviewFrameCheck {
                     }
                 });
             }
-            if (mc.level.getBlockState(PENDING).isAir() != (test == Case.PENDING_REMOVED)) return;
+            var expectedBlock = test == Case.PENDING_REMOVED ? Blocks.AIR : pendingState.getBlock();
+            if (!mc.level.getBlockState(PENDING).is(expectedBlock)) return;
             if (test == Case.PENDING_CHECKERBOARD) {
-                if (!mc.level.getBlockState(PENDING).is(pendingState.getBlock()) || LandscapeBlock.plan(mc.level,PENDING,name).rows()!=1) return;
+                if (LandscapeBlock.plan(mc.level, PENDING, name).rows() != 1) return;
                 var preview = PlacementPreview.staged(mc.level,Imsm.CATALOG.get(name),PENDING,new PendingGenerators.Entry());
                 if (preview.box().getXSpan()!=32 || preview.box().getYSpan()!=1 || preview.box().getZSpan()!=32)
                     throw new AssertionError("Synced checkerboard " + preview);
@@ -129,6 +158,15 @@ public final class PreviewFrameCheck {
             if (receivedAt < 0) receivedAt = ticks;
             if (ticks - receivedAt < 15) return;
         }
+        var expectedHit = test.expectedTarget();
+        if (!(mc.hitResult instanceof BlockHitResult hit) || hit.getType() != HitResult.Type.BLOCK
+            || !expectedHit.equals(hit.getBlockPos())) return;
+        if (test == Case.PENDING_LOOK_AWAY || test == Case.PENDING_RETARGETED || test == Case.PENDING_TOGGLED) {
+            var house = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath(Imsm.ID, "blockhouse"));
+            if (!mc.level.getBlockState(PENDING).is(house))
+                throw new AssertionError(test + " requires the same pending house to remain in view");
+        }
+        if (test == Case.AFTER_BUILD && !mc.level.getBlockState(expectedHit).is(Blocks.COBBLESTONE)) return;
         var pos = switch (test) {
             case GRASS -> SUPPORT.east().above();
             case BLOCKED -> SUPPORT.south(3);
@@ -196,9 +234,17 @@ public final class PreviewFrameCheck {
                 if (!mc.level.getBlockState(corner).is(Blocks.COBBLESTONE) || mc.level.getBlockState(placed).is(house)) return;
                 pressStage++;
                 System.out.println("IMSM_DISTINCT_CLICKS_OK held 24 ticks, released, clicked again, house built");
-                mc.stop();
             }
         }
+    }
+
+    private static boolean samePixels(NativeImage source, NativeImage after) {
+        for (int y = 0; y < after.getHeight(); y++) {
+            for (int x = 0; x < after.getWidth(); x++) {
+                if (after.getPixelRGBA(x, y) != source.getPixelRGBA(x, y)) return false;
+            }
+        }
+        return true;
     }
 
     private static int changed(NativeImage source, NativeImage after, boolean red) {
@@ -230,15 +276,15 @@ public final class PreviewFrameCheck {
         try (var after = Screenshot.takeScreenshot(mc.getMainRenderTarget())) {
             int green = changed(before, after, false), red = changed(before, after, true);
             var test = CASES[step];
-            boolean matches = test.hidden() ? green + red == 0 : test.red() ? red >= 15 && green == 0 : green >= 15 && red == 0;
+            boolean matches = test.hidden() ? samePixels(before, after) : test.red() ? red >= 15 && green == 0 : green >= 15 && red == 0;
             if (!matches)
                 throw new AssertionError(CASES[step] + " outline pixels green=" + green + " red=" + red);
             if (test.pending() && !test.hidden()) {
                 int textPixels = labelPixels(after);
-                if (textPixels < 10) {
+                if (textPixels < 10 || green - textPixels < 15) {
                     before.writeToFile(mc.gameDirectory.toPath().resolve("label-before.png"));
                     after.writeToFile(mc.gameDirectory.toPath().resolve("label-after.png"));
-                    throw new AssertionError(test + " world label pixels=" + textPixels);
+                    throw new AssertionError(test + " green pixels=" + green + ", world label pixels=" + textPixels);
                 }
                 System.out.println("IMSM_PENDING_WORLD_LABEL " + test + " pixels=" + textPixels);
             }
@@ -265,14 +311,16 @@ public final class PreviewFrameCheck {
         event.getGuiGraphics().flush();
         try (var frame = Screenshot.takeScreenshot(mc.getMainRenderTarget())) {
             int pixels = changed(beforeHud, frame, CASES[step].red());
-            if (CASES[step].hidden() || CASES[step].pending() ? pixels != 0 : pixels < 10) throw new AssertionError(CASES[step] + " HUD pixels=" + pixels);
+            boolean expectHud = !CASES[step].hidden() && !CASES[step].pending();
+            if (expectHud ? pixels < 10 : !samePixels(beforeHud, frame)) throw new AssertionError(CASES[step] + " HUD pixels=" + pixels);
             System.out.printf("IMSM_PREVIEW_HUD %s pixels=%d%n", CASES[step], pixels);
             frame.writeToFile(mc.gameDirectory.toPath().resolve("preview-" + CASES[step].name().toLowerCase(java.util.Locale.ROOT) + ".png"));
         }
         beforeHud.close();
         beforeHud = null;
         if (++step == CASES.length) {
-            System.out.println("IMSM_PREVIEW_FRAMEBUFFER_OK");
+            System.out.println("IMSM_PREVIEW_FRAMEBUFFER_OK " + CASES.length + " cases");
+            mc.stop();
         }
     }
 }

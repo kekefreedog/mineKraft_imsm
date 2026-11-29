@@ -13,6 +13,7 @@ allprojects {
             gameDirectory.set(layout.projectDirectory.dir('build/verification/preview-client'))
             programArguments.addAll('--quickPlaySingleplayer', 'preview-test', '--width', '854', '--height', '480')
             systemProperty 'imsm.verifyPreview', 'true'
+            systemProperty 'imsm.hidePreviewWindow', providers.gradleProperty('imsmHidePreviewWindow').getOrElse('false')
         }
         neoForge.runs.configureEach {
             if (name == 'server') gameDirectory.set(layout.projectDirectory.dir(
