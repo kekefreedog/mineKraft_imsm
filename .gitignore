@@ -5,3 +5,11 @@ run/
 /reference/
 .DS_Store
 __pycache__/
+.resume-twostep.sh
+.gradle-home/
+runs/
+.idea/
+*.iml
+out/
+codex-run*.log
+.resume-*.sh

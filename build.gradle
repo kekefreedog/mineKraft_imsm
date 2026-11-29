@@ -56,3 +56,7 @@ tasks.withType(JavaCompile).configureEach {
 tasks.named('runServer', JavaExec) {
     standardInput = System.in
 }
+
+tasks.named('jar') {
+    from('LICENSE', 'NOTICE.md', 'TEMPLATE_LICENSE.txt')
+}
